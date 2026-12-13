@@ -305,7 +305,7 @@
 "175f6ab492",
 "41a32ff8b9",
 "81ea2bb266",
-"15f26b606d"
+"4e2b87e390"
 ],
 "soft": [
 "0bba039e1a",
@@ -356,6 +356,72 @@
 "57d7f743bb"
 ]
 },
+"/accordion-in-norteno-music.html": {
+"hard": [
+"f3aa4d2af6",
+"674378dfe7",
+"94454b5912",
+"3deb5d2375",
+"843502a1df",
+"5436db3006",
+"53acbd47af",
+"04770da973",
+"4bf320a3fa",
+"1f2e795b21",
+"7597eb0fa7",
+"b111071aba",
+"791c2b5c41",
+"2be4e631c1",
+"69b126ed00",
+"93ccc551b8",
+"fbf80c2941",
+"7e52ed03b2",
+"2d43a3d31b",
+"7dcc9c9ca4",
+"97f8f41b58",
+"fed2f54919",
+"2515543501"
+],
+"soft": [
+"0bba039e1a",
+"21191a043a",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
+"/accordion-in-slovenian-and-balkan-music.html": {
+"hard": [
+"5541b61a6d",
+"8761b47864",
+"0766bc8b10",
+"0309f24621",
+"3bbdbf7d17",
+"3af594c060",
+"537a53664e",
+"d86c72cf27",
+"7a1d99db3e",
+"ba17fe5d82",
+"877948aa99",
+"99ada8e0f7",
+"0571fc52b1",
+"d9f97d521c",
+"b718a7bad4",
+"18467599c8",
+"63788fc333",
+"4eb516310c",
+"611e323cc5",
+"f84901dbb7",
+"97f8f41b58",
+"2515543501",
+"5caeba0165"
+],
+"soft": [
+"0bba039e1a",
+"21191a043a",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
 "/accordion-registers-explained.html": {
 "hard": [
 "5845e40779",
@@ -390,7 +456,7 @@
 "39d119bbb8",
 "41a32ff8b9",
 "81ea2bb266",
-"15f26b606d"
+"9e4c19da04"
 ],
 "soft": [
 "0bba039e1a",
@@ -443,6 +509,74 @@
 "57d7f743bb"
 ]
 },
+"/accordion-size-and-weight-guide.html": {
+"hard": [
+"980059c4d6",
+"389455e06d",
+"e6e2188168",
+"dcfcfd2791",
+"f5c6106764",
+"513b7d42d2",
+"0e144ba0d3",
+"5cf2348987",
+"ea656fc908",
+"bbef8a565f",
+"cec6f8761c",
+"b18e48deba",
+"ab39ca8928",
+"967faaf36d",
+"48f7b5ea6b",
+"3d73aafbb6",
+"c28cce79d5",
+"11cd5bbbe0",
+"0d2dfd59bc",
+"111bfa5f32",
+"e758fd700a",
+"2886db7c1d",
+"31f438403f",
+"64a5dcb3f2",
+"fed2f54919"
+],
+"soft": [
+"0bba039e1a",
+"450306b8cf",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
+"/accordion-tuning-musette-dry-swing.html": {
+"hard": [
+"10a2e52c5a",
+"9e4c19da04",
+"7016c9d7c5",
+"4984a14d16",
+"f3b33366ce",
+"fc7bd400f0",
+"561399c368",
+"a2a4985f29",
+"dac6423042",
+"826ca6eaf9",
+"610ab98b60",
+"3e71deb5f6",
+"8da85c9bd3",
+"dab3d9c1b4",
+"34ee685983",
+"3d9fb06306",
+"c17f6fd614",
+"bf772e53bf",
+"bc5cc844a0",
+"ad0586503a",
+"3bd6b76a2c",
+"d6d751dea1",
+"e4738ac2f4"
+],
+"soft": [
+"0bba039e1a",
+"21191a043a",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
 "/bandoneon-vs-accordion-in-tango.html": {
 "hard": [
 "7e409b66be",
@@ -475,7 +609,7 @@
 "1aeb0c7f9f",
 "f915e19424",
 "13091b56da",
-"1872cf884a"
+"f7b059f7a2"
 ],
 "soft": [
 "9ad865ce01",
@@ -490,6 +624,36 @@
 "2b79511546",
 "00efff4573",
 "74d78ede1a",
+"5a65f6cb25",
+"ff93cffa68",
+"fed2f54919",
+"6706ae7818",
+"afebdc6ed2",
+"cb915205ea",
+"ae6d7a6b83",
+"a5eddc3752",
+"389455e06d",
+"e6e2188168",
+"97f8f41b58",
+"e6dbb88346",
+"f7b059f7a2",
+"74e4a64c05",
+"674378dfe7",
+"94454b5912",
+"8761b47864",
+"0766bc8b10",
+"f851389bb7",
+"ac0a0c4cb2",
+"4e2b87e390",
+"a3f65b0aa9",
+"9e4c19da04",
+"7016c9d7c5",
+"b990a7ba96",
+"fab97d200b",
+"2515543501",
+"1b033d30f4",
+"dc387e8772",
+"0e01c8c485",
 "f915e19424",
 "0851758f0d",
 "13091b56da",
@@ -636,6 +800,40 @@
 "57d7f743bb"
 ]
 },
+"/cello-vs-double-bass.html": {
+"hard": [
+"dea2604e67",
+"f851389bb7",
+"ac0a0c4cb2",
+"845f52039c",
+"ffe385686d",
+"05d821984e",
+"c9bbcf2806",
+"99ca04a6fd",
+"21e67f2636",
+"f4d4da5385",
+"bf578f2090",
+"a72bca1950",
+"50af1d5df6",
+"bad65bcb09",
+"3dd512970d",
+"6218859473",
+"006c4374bb",
+"43746ee0c4",
+"1e71202988",
+"c2475af566",
+"eff8084fc3",
+"0cf331275b",
+"bdd1ddaef0",
+"bf2ab22cda"
+],
+"soft": [
+"0bba039e1a",
+"c4dfcbb561",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
 "/circle-of-fifths-explained.html": {
 "hard": [
 "5c3df1ba6d",
@@ -674,6 +872,39 @@
 "soft": [
 "ab2a578c9c",
 "6e38dcbc2f",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
+"/concertina-vs-accordion.html": {
+"hard": [
+"314f1c3cec",
+"f7b059f7a2",
+"74e4a64c05",
+"131389572a",
+"a581a525e1",
+"ce7018dc5e",
+"7fe73a4b1e",
+"60bd941bc5",
+"c3cc883cf3",
+"7f14bbe892",
+"91620788dd",
+"183968dc5e",
+"9b9f4725d2",
+"d476ed3dbd",
+"cbb33a3749",
+"6bdb4ea73b",
+"c688eab5ad",
+"915fd2dc33",
+"7320d6a0fd",
+"b88d0c00ea",
+"c6757e1cab",
+"97f8f41b58",
+"5786c93db0"
+],
+"soft": [
+"0bba039e1a",
+"21191a043a",
 "70f8bb9a8a",
 "57d7f743bb"
 ]
@@ -723,6 +954,73 @@
 "57d7f743bb"
 ]
 },
+"/cyrill-demian-who-invented-the-accordion.html": {
+"hard": [
+"bd4f4bc264",
+"4e2b87e390",
+"a3f65b0aa9",
+"b142907112",
+"03598c2bf1",
+"ee512e73fb",
+"07bc2727ea",
+"8785dd4d19",
+"b59dcc40f9",
+"8a618be6b8",
+"dc0080e934",
+"817ff0dae9",
+"447c7bfe71",
+"b5fd2b3843",
+"3868a5204c",
+"2a5f9d294e",
+"80b7dfae8c",
+"526ef12de9",
+"60572b18e4",
+"5786c93db0",
+"acb14c6e56",
+"f7b059f7a2"
+],
+"soft": [
+"0bba039e1a",
+"21191a043a",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
+"/diatonic-vs-chromatic-accordion.html": {
+"hard": [
+"7b0ac1c8ba",
+"97f8f41b58",
+"e6dbb88346",
+"e32b40a7ac",
+"88e64a79de",
+"cfd0211476",
+"17ff768414",
+"506d1f38d6",
+"1ab7e05e2c",
+"0e211a3d2f",
+"374b7f97e8",
+"ce166e0fc2",
+"f3dbadf94f",
+"3b7738717c",
+"10b1486cf6",
+"384917c9cf",
+"3bc0678896",
+"04c12662ed",
+"d38bd6d69d",
+"1d77f0995b",
+"c7f5919720",
+"04c9efd6e2",
+"f7d24c1bcf",
+"acb14c6e56",
+"f7b059f7a2"
+],
+"soft": [
+"0bba039e1a",
+"21191a043a",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
 "/discovering-the-wrold-of-violins.html": {
 "hard": [
 "4433830582",
@@ -758,7 +1056,7 @@
 "ba3d9667f1",
 "652836f781",
 "02b3a92cd3",
-"0cf331275b"
+"f851389bb7"
 ],
 "soft": [
 "d0a9ebe3f0",
@@ -1026,6 +1324,39 @@
 "57d7f743bb"
 ]
 },
+"/easy-accordion-songs-for-beginners.html": {
+"hard": [
+"ef6913af86",
+"dc387e8772",
+"0e01c8c485",
+"ecc04ac150",
+"ed1f8678dc",
+"22763384c0",
+"f0e7db834e",
+"d5174c4d86",
+"ac6bfa5474",
+"a20385b454",
+"cad538a58b",
+"c8ee71cc1e",
+"77db66a61a",
+"26e06d40bf",
+"52b794d5bd",
+"84ffbbfb8f",
+"ee66cd00f4",
+"6990c41259",
+"3ae3950234",
+"e3575c9e4a",
+"0d10570df7",
+"15f26b606d",
+"b990a7ba96"
+],
+"soft": [
+"0bba039e1a",
+"21191a043a",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
 "/exploring-accordion-lessons-and-buying-options-in-singapore.html": {
 "hard": [
 "6945edebef",
@@ -1066,6 +1397,76 @@
 "soft": [
 "d0a9ebe3f0",
 "450306b8cf",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
+"/famous-accordion-players.html": {
+"hard": [
+"ea90efc1f7",
+"2515543501",
+"1b033d30f4",
+"cfbbb5c0d6",
+"8d0fcff9b0",
+"e441f234bb",
+"d3bd6abeb5",
+"0f940a4107",
+"7dfbe9d7d6",
+"92a7a89b4b",
+"81675b3c93",
+"373480202c",
+"6b56890b87",
+"027aff00e2",
+"83a740e885",
+"f293f010ab",
+"ac8b673286",
+"2211c39366",
+"dce1e2d03f",
+"9d12a1ef43",
+"2b32b73295",
+"c091f6fd33",
+"81ea2bb266",
+"674378dfe7"
+],
+"soft": [
+"0bba039e1a",
+"21191a043a",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
+"/free-accordion-sheet-music.html": {
+"hard": [
+"3f2867b2e3",
+"5a65f6cb25",
+"ff93cffa68",
+"9adf406480",
+"9a54a27b8a",
+"da318d4ba6",
+"63b5d94a94",
+"006414bebb",
+"2f08c33d5d",
+"8e870b1d27",
+"cf4a517af6",
+"9dffd8e09b",
+"98cb34af3f",
+"6c7eedbeed",
+"c74dc1663d",
+"bbe20f1a6b",
+"9eca2d35b8",
+"448e81c3a6",
+"424652cb73",
+"6d06bb2b35",
+"d5af2f81a7",
+"88280497da",
+"e97231b264",
+"15f26b606d",
+"41a32ff8b9",
+"c90cfe3fa1"
+],
+"soft": [
+"0bba039e1a",
+"21191a043a",
 "70f8bb9a8a",
 "57d7f743bb"
 ]
@@ -1149,6 +1550,42 @@
 "soft": [
 "9ad865ce01",
 "6ce6b53926",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
+"/hohner-accordions-explained.html": {
+"hard": [
+"3bc3f482f4",
+"fed2f54919",
+"6706ae7818",
+"f36b30eb28",
+"d7a16750b1",
+"1481784c15",
+"5567f49417",
+"dc58b98dab",
+"ab75d7f527",
+"53a02e7bc4",
+"838a55e13b",
+"6bb2814461",
+"36ce96ac45",
+"abc6f51613",
+"45c6eba9c1",
+"a4d20d3f9b",
+"88fafad697",
+"6a5b12e529",
+"89aff2bb3a",
+"53c89027ff",
+"f31ff1ac7b",
+"73859a99e7",
+"2b1d625540",
+"31f438403f",
+"02b3a92cd3",
+"ae6d7a6b83"
+],
+"soft": [
+"0bba039e1a",
+"450306b8cf",
 "70f8bb9a8a",
 "57d7f743bb"
 ]
@@ -1282,6 +1719,41 @@
 "57d7f743bb"
 ]
 },
+"/how-much-does-an-accordion-cost.html": {
+"hard": [
+"c81ec9a917",
+"ae6d7a6b83",
+"a5eddc3752",
+"2325d53384",
+"e4313617a5",
+"859effce94",
+"717593c67d",
+"c89d21549b",
+"9f3312f900",
+"cb3ffa36b3",
+"6217104414",
+"355a875d4f",
+"3bfa5f1d70",
+"263331b352",
+"bb6ad050c4",
+"1af18e56b5",
+"3eac85b855",
+"6d4b443b25",
+"72e3f4733c",
+"065f6d3cf3",
+"eda94a3110",
+"09fd0e5a8d",
+"fed2f54919",
+"31f438403f",
+"02b3a92cd3"
+],
+"soft": [
+"0bba039e1a",
+"450306b8cf",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
 "/how-to-choose-a-double-bass.html": {
 "hard": [
 "28188ab280",
@@ -1359,7 +1831,7 @@
 "315d49692e",
 "bf2ab22cda",
 "652836f781",
-"02b3a92cd3"
+"389455e06d"
 ],
 "soft": [
 "d0a9ebe3f0",
@@ -1407,6 +1879,41 @@
 "soft": [
 "9ad865ce01",
 "6ce6b53926",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
+"/how-to-play-accordion-first-lesson.html": {
+"hard": [
+"b3a9db69e1",
+"b990a7ba96",
+"fab97d200b",
+"b3d46a0e04",
+"c306018c7b",
+"5b3a583da8",
+"b23117a0a9",
+"d34ee576ae",
+"94d799db01",
+"ec5bc59d10",
+"609b9689c8",
+"16e496275a",
+"1823eff2b0",
+"ec14f3f9d1",
+"f2eb948bbe",
+"111a8e99ef",
+"9119973505",
+"fc64cfb004",
+"2e58689460",
+"4b65bde9ff",
+"71c5ec8b03",
+"e60a339516",
+"64a5dcb3f2",
+"41a32ff8b9",
+"c90cfe3fa1"
+],
+"soft": [
+"0bba039e1a",
+"21191a043a",
 "70f8bb9a8a",
 "57d7f743bb"
 ]
@@ -2008,6 +2515,39 @@
 "soft": [
 "ab2a578c9c",
 "6e38dcbc2f",
+"70f8bb9a8a",
+"57d7f743bb"
+]
+},
+"/roland-v-accordion-fr1x-fr4x-fr8x.html": {
+"hard": [
+"d6456b2ed9",
+"afebdc6ed2",
+"cb915205ea",
+"87b55cf44d",
+"ebfb8affa2",
+"235dcafad2",
+"095ed5f7b2",
+"16f734ca76",
+"0922c34bb2",
+"13dc9d0069",
+"f66c2a8add",
+"2890d87470",
+"4263fee45a",
+"63efd25297",
+"7308ff1f52",
+"26f3fd1633",
+"894f3cd714",
+"a3ddd27d09",
+"422f70f55b",
+"a7e5dc35a7",
+"31f438403f",
+"9e4c19da04",
+"f7d24c1bcf"
+],
+"soft": [
+"0bba039e1a",
+"450306b8cf",
 "70f8bb9a8a",
 "57d7f743bb"
 ]

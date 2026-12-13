@@ -7,7 +7,7 @@
   "image_title": "accordion.sg — Accordion & Double Bass in Singapore | A&G Academy"
  },
  "blog.html": {
-  "lastmod": "2026-09-30",
+  "lastmod": "2026-12-13",
   "changefreq": "weekly",
   "priority": "0.9",
   "image": "https://accordion.sg/images/og-blog.jpg",
@@ -397,5 +397,110 @@
   "priority": "0.6",
   "image": "https://accordion.sg/images/og-trio.jpg",
   "image_title": "Who was Astor Piazzolla?"
+ },
+ "free-accordion-sheet-music.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-library.jpg",
+  "image_title": "Free accordion sheet music: where to find it and how to read it"
+ },
+ "hohner-accordions-explained.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-shop.jpg",
+  "image_title": "Hohner accordions explained"
+ },
+ "roland-v-accordion-fr1x-fr4x-fr8x.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-shop.jpg",
+  "image_title": "Roland digital accordions: FR-1x vs FR-4x vs FR-8x"
+ },
+ "how-much-does-an-accordion-cost.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-shop.jpg",
+  "image_title": "How much does an accordion cost?"
+ },
+ "accordion-size-and-weight-guide.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-shop.jpg",
+  "image_title": "Accordion sizes and weight: which size do you need?"
+ },
+ "diatonic-vs-chromatic-accordion.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-home.jpg",
+  "image_title": "Diatonic vs chromatic accordion: what is the difference?"
+ },
+ "concertina-vs-accordion.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-home.jpg",
+  "image_title": "Concertina vs accordion: how they differ"
+ },
+ "accordion-in-norteno-music.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-home.jpg",
+  "image_title": "The accordion in norteño and Tejano music"
+ },
+ "accordion-in-slovenian-and-balkan-music.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-home.jpg",
+  "image_title": "The accordion in Slovenian and Balkan music"
+ },
+ "cello-vs-double-bass.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-about.jpg",
+  "image_title": "Cello vs double bass: what is the difference?"
+ },
+ "cyrill-demian-who-invented-the-accordion.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-home.jpg",
+  "image_title": "Who invented the accordion? Cyrill Demian and the 1829 patent"
+ },
+ "accordion-tuning-musette-dry-swing.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-home.jpg",
+  "image_title": "Accordion tuning explained: dry, swing, musette and wet"
+ },
+ "how-to-play-accordion-first-lesson.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-lessons.jpg",
+  "image_title": "How to play the accordion: your first lesson"
+ },
+ "famous-accordion-players.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-home.jpg",
+  "image_title": "Famous accordion players you should hear"
+ },
+ "easy-accordion-songs-for-beginners.html": {
+  "lastmod": "2026-12-13",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-library.jpg",
+  "image_title": "Easy accordion songs for beginners"
  }
 }

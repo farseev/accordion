@@ -86,6 +86,8 @@ def main():
     en_entities = {}
     for f in sorted(pages, key=lambda x: (os.path.dirname(x) != ROOT, x)):
         h = open(f, encoding="utf-8").read()
+        if re.search(r'<meta http-equiv="refresh" content="0;', h):
+            continue  # legacy-URL redirect stub (e.g. /about/ -> /about.html)
         base = os.path.basename(f)
         is_root = os.path.dirname(f) == ROOT
         utility = base in NOINDEX

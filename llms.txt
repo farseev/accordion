@@ -23,7 +23,7 @@ Licence: content may be quoted and cited with attribution to accordion.sg.
 - [Buy a Piano Accordion in Singapore | accordion.sg](https://accordion.sg/shop-piano.html): Fourteen accordions in stock in Singapore, S$1,556 to S$4,677. Choose your bass side on the card, see the price update, and check out by card or reserve on WhatsApp.
 - [Accordion & Double Bass Lessons in Singapore | A&G Academy](https://accordion.sg/lessons.html): Accordion and bayan lessons with Aleks Farseev, double bass and chamber coaching with SSO Principal Bass Guennadi Mouzyka. Beginners to conservatory auditions.
 - [Accordion Score Library — 740+ Free Scores | accordion.sg](https://accordion.sg/library.html): A free, graded, multilingual library of 743 accordion and bayan scores, Grade 1 to Virtuoso, searchable by composer, genre, difficulty and ensemble.
-- [Journal](https://accordion.sg/blog.html): 50 articles on tango, music theory, the accordion and the double bass.
+- [Journal](https://accordion.sg/blog.html): 65 articles on tango, music theory, the accordion and the double bass.
 
 ## The people
 - **Aleks Farseev** — accordion, bayan. Born and trained in Russia; founder of Accordion Singapore; repeat international competition prize-winner; built the free Score Library.
@@ -49,6 +49,66 @@ Licence: content may be quoted and cited with attribution to accordion.sg.
 ## Articles
 
 Each article below is answered in one paragraph on its own page; the quoted line is the article's own short answer.
+
+### Free accordion sheet music: where to find it and how to read it
+https://accordion.sg/free-accordion-sheet-music.html — Accordion
+> Free accordion sheet music comes from three places: public-domain archives such as IMSLP and Mutopia, scores shared by teachers and accordion societies, and curated libraries like ours, which holds 743 accordion and bayan scores graded from Grade 2 to Virtuoso. The right hand reads the treble staff like piano music; the left hand reads the bass staff, where letters such as M, m and 7 mark the preset chord buttons.
+
+### Hohner accordions explained
+https://accordion.sg/hohner-accordions-explained.html — Buying guides
+> Hohner sorts its accordions into families. Nova and Bravo are light piano accordions for children and beginners, Amica adds a fourth reed for adults who want more colour, and Morino and Gola are the professional and flagship instruments. On the button side, the Panther is the entry three-row diatonic and the Corona is the standard in norteño music.
+
+### Roland digital accordions: FR-1x vs FR-4x vs FR-8x
+https://accordion.sg/roland-v-accordion-fr1x-fr4x-fr8x.html — Buying guides
+> Roland's V-Accordions come in three sizes. The FR-1x is the small, light one with 26 keys. The FR-4x has 37 keys and 120 bass buttons and shares its sound engine with the flagship. The FR-8x is the full-size flagship with 41 keys and Dynamic Bellows Behavior, which imitates how an acoustic bellows changes resistance. Each also comes as a button version with a b suffix.
+
+### How much does an accordion cost?
+https://accordion.sg/how-much-does-an-accordion-cost.html — Buying guides
+> A new beginner piano accordion usually costs between about S$1,500 and S$3,000. Intermediate three-reed instruments run from about S$2,500 to S$5,000, professional accordions with a tone chamber from roughly S$8,000 to S$20,000, and concert bayans with a free-bass converter can cost more than S$30,000. A well-checked used instrument can cost much less.
+
+### Accordion sizes and weight: which size do you need?
+https://accordion.sg/accordion-size-and-weight-guide.html — Buying guides
+> Accordions are sized by the number of treble keys and bass buttons. A small 26-key, 48-bass accordion weighs around 5 to 7 kg, a 72-bass around 8 to 9 kg, and a full 41-key, 120-bass instrument around 10 to 13 kg, with concert models heavier. The right size lets the instrument sit on your thigh with the top of the keyboard below your chin.
+
+### Diatonic vs chromatic accordion: what is the difference?
+https://accordion.sg/diatonic-vs-chromatic-accordion.html — Accordion
+> A diatonic accordion is bisonoric: each button plays one note on the push and a different note on the pull, and the instrument is built in one or more fixed keys. A chromatic accordion is unisonoric: every key or button gives the same note in both directions, and all twelve notes are available in every octave. Piano accordions and bayans are chromatic; melodeons, Cajun accordions and the Steirische Harmonika are diatonic.
+
+### Concertina vs accordion: how they differ
+https://accordion.sg/concertina-vs-accordion.html — Accordion
+> Both are free-reed instruments driven by a bellows, but a concertina is small and usually hexagonal, with buttons on both ends that press along the line of the bellows, and no separate bass and chord buttons. An accordion has a keyboard or buttons on the right, a bass and chord system on the left, and buttons that press across the bellows.
+
+### The accordion in norteño and Tejano music
+https://accordion.sg/accordion-in-norteno-music.html — Accordion
+> The accordion arrived in northern Mexico and south Texas with European immigrants and railways in the late nineteenth century. Paired with the twelve-string bajo sexto, the three-row diatonic button accordion became the core of conjunto and norteño music. Players such as Narciso Martínez, Flaco Jiménez and Ramón Ayala defined the style, usually on Hohner instruments in G-C-F or F-B♭-E♭.
+
+### The accordion in Slovenian and Balkan music
+https://accordion.sg/accordion-in-slovenian-and-balkan-music.html — Accordion
+> Slovenia and the Balkans are among the places where the accordion is searched for most. In Slovenia the diatonic frajtonarica drives the Alpine folk sound made famous by the Avsenik brothers. In Serbia, Bosnia and Croatia the chromatic accordion, the harmonika, leads kolo dances, accompanies sevdah songs and plays the fast odd-meter dances of the region.
+
+### Cello vs double bass: what is the difference?
+https://accordion.sg/cello-vs-double-bass.html — Double bass
+> The double bass is larger and lower than the cello. The cello is tuned in fifths, C-G-D-A, is played seated and reads bass, tenor and treble clef. The double bass, also called the contrabass, is tuned in fourths, E-A-D-G, is usually played standing, and sounds an octave lower than written. In the orchestra the basses double the cellos an octave below; in jazz the bass is the engine of the rhythm section.
+
+### Who invented the accordion? Cyrill Demian and the 1829 patent
+https://accordion.sg/cyrill-demian-who-invented-the-accordion.html — Accordion
+> The accordion was patented in Vienna on 6 May 1829 by Cyrill Demian, an organ and piano maker of Armenian origin, working with his sons. His small instrument had a bellows and a few buttons, each of which played a whole chord, which is why he named it the Accordion, from the word Akkord. It built on earlier free-reed experiments in Europe that go back to the Chinese sheng.
+
+### Accordion tuning explained: dry, swing, musette and wet
+https://accordion.sg/accordion-tuning-musette-dry-swing.html — Accordion
+> Many accordions have two or three reed sets at the same pitch, and the tuner deliberately sets them slightly apart so they beat against each other. Dry tuning has no beat; swing has a slow, gentle beat; musette has a clear shimmer; and wet tuning has a fast, strong tremolo. The style is set when the instrument is tuned and decides much of its character.
+
+### How to play the accordion: your first lesson
+https://accordion.sg/how-to-play-accordion-first-lesson.html — Accordion
+> Sit on a chair without arms, put on both shoulder straps so the instrument rests on your left thigh, and open the bellows strap. Find middle C on the keyboard and the C bass button, which has a small dimple. Then practise moving the bellows smoothly, play a C major scale with the right hand, and add the left hand as C bass followed by the C major chord.
+
+### Famous accordion players you should hear
+https://accordion.sg/famous-accordion-players.html — Accordion
+> The accordion's great players span many styles. For French musette, hear Yvette Horner and Marcel Azzola. For jazz, Art Van Damme and Richard Galliano. For the concert accordion, Mogens Ellegaard, Friedrich Lips and Ksenija Sidorova. For folk and popular music, Flaco Jiménez, Slavko Avsenik and Clifton Chenier. And for tango, Astor Piazzolla on the bandoneon, the accordion's close cousin.
+
+### Easy accordion songs for beginners
+https://accordion.sg/easy-accordion-songs-for-beginners.html — Accordion
+> Good first accordion songs use a small range in the right hand and one or two bass and chord buttons in the left. Ode to Joy, When the Saints Go Marching In, Korobeiniki, La Cucaracha and simple waltzes in C, G or F are ideal. After those, graded pieces such as Chetvertkov's "Swallows" or Derbenko's "Mini-Waltz" from our free library are the next step.
 
 ### How to listen to tango
 https://accordion.sg/how-to-listen-to-tango.html — Tango & Piazzolla
