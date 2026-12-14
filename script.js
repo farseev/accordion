@@ -277,6 +277,23 @@ document.addEventListener("DOMContentLoaded",()=>{
   n.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
     n.classList.remove("open"); b.classList.remove("on"); b.setAttribute("aria-expanded","false");
   }));
+  /* desktop: if the links + language + "Book us" don't fit on one line (long
+     languages, mid widths), fold the header into the burger menu instead of wrapping */
+  const nav=document.querySelector(".nav"), first=n.querySelector("a"), cta=n.querySelector(".navcta");
+  const fit=()=>{
+    if(!nav||!first||!cta) return;
+    nav.classList.remove("navfold");
+    if(window.innerWidth<=820) return;
+    const nr=n.getBoundingClientRect(), wr=nav.querySelector(".wordmark").getBoundingClientRect();
+    if(cta.getBoundingClientRect().top-first.getBoundingClientRect().top>8 ||
+       (nr.left<wr.right && nr.right>wr.left)){
+      nav.classList.add("navfold");
+    } else { n.classList.remove("open"); b.classList.remove("on"); b.setAttribute("aria-expanded","false"); }
+  };
+  fit();
+  window.addEventListener("resize",fit);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
+  window.addEventListener("load",fit);
 });
 
 
