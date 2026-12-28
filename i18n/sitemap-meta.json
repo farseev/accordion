@@ -7,7 +7,7 @@
   "image_title": "accordion.sg — Accordion & Double Bass in Singapore | A&G Academy"
  },
  "blog.html": {
-  "lastmod": "2026-12-13",
+  "lastmod": "2026-12-28",
   "changefreq": "weekly",
   "priority": "0.9",
   "image": "https://accordion.sg/images/og-blog.jpg",
@@ -502,5 +502,40 @@
   "priority": "0.6",
   "image": "https://accordion.sg/images/og-library.jpg",
   "image_title": "Easy accordion songs for beginners"
+ },
+ "how-to-play-double-bass-first-lesson.html": {
+  "lastmod": "2026-12-28",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-about.jpg",
+  "image_title": "How do you play the double bass? A first lesson"
+ },
+ "accordion-for-kids-when-to-start.html": {
+  "lastmod": "2026-12-28",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-shop.jpg",
+  "image_title": "Accordion for kids: when can a child start?"
+ },
+ "button-accordion-notes-c-system-b-system.html": {
+  "lastmod": "2026-12-28",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-home.jpg",
+  "image_title": "Button accordion notes: how the C-system and B-system work"
+ },
+ "from-piano-to-accordion.html": {
+  "lastmod": "2026-12-28",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-home.jpg",
+  "image_title": "From piano to accordion: what carries over and what is new"
+ },
+ "instruments-similar-to-the-accordion.html": {
+  "lastmod": "2026-12-28",
+  "changefreq": "monthly",
+  "priority": "0.6",
+  "image": "https://accordion.sg/images/og-home.jpg",
+  "image_title": "Which instruments are similar to the accordion?"
  }
 }
