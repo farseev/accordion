@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>โน้ตแอคคอร์เดียนแบบปุ่ม: อธิบายระบบ C และระบบ B</title>
+<meta name="description" content="โน้ตอยู่ตรงไหนบนแอคคอร์เดียนปุ่มโครมาติก: ระบบ C และระบบ B ทีละแถว กฎเบื้องหลังทั้งสองแบบ และวิธีเล่น C เมเจอร์ในแต่ละระบบ">
+<meta name="keywords" content="button accordion notes, C system accordion, B system accordion, chromatic button accordion layout, button accordion keys chart, bayan notes, C system vs B system">
+<link rel="canonical" href="https://accordion.sg/th/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="en" href="https://accordion.sg/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="es" href="https://accordion.sg/es/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="fr" href="https://accordion.sg/fr/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="de" href="https://accordion.sg/de/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="it" href="https://accordion.sg/it/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="pt" href="https://accordion.sg/pt/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="ru" href="https://accordion.sg/ru/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://accordion.sg/zh-hans/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://accordion.sg/zh-hant/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="ja" href="https://accordion.sg/ja/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="ko" href="https://accordion.sg/ko/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="th" href="https://accordion.sg/th/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="vi" href="https://accordion.sg/vi/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="id" href="https://accordion.sg/id/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="ms" href="https://accordion.sg/ms/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="ta" href="https://accordion.sg/ta/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="hi" href="https://accordion.sg/hi/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="fil" href="https://accordion.sg/fil/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="ar" href="https://accordion.sg/ar/button-accordion-notes-c-system-b-system.html">
+<link rel="alternate" hreflang="x-default" href="https://accordion.sg/button-accordion-notes-c-system-b-system.html">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#2B2A38">
+<meta property="og:site_name" content="accordion.sg">
+<meta property="og:title" content="โน้ตแอคคอร์เดียนแบบปุ่ม: อธิบายระบบ C และระบบ B">
+<meta property="og:description" content="โน้ตอยู่ตรงไหนบนแอคคอร์เดียนปุ่มโครมาติก: ระบบ C และระบบ B ทีละแถว กฎเบื้องหลังทั้งสองแบบ และวิธีเล่น C เมเจอร์ในแต่ละระบบ">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://accordion.sg/th/button-accordion-notes-c-system-b-system.html">
+<meta property="og:image" content="https://accordion.sg/images/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="accordion.sg — Accordion Singapore / A&amp;G Academy">
+<meta property="og:locale" content="th_TH">
+<meta property="og:locale:alternate" content="en_SG">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ms_MY">
+<meta property="og:locale:alternate" content="ta_IN">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="tl_PH">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="โน้ตแอคคอร์เดียนแบบปุ่ม: อธิบายระบบ C และระบบ B">
+<meta name="twitter:description" content="โน้ตอยู่ตรงไหนบนแอคคอร์เดียนปุ่มโครมาติก: ระบบ C และระบบ B ทีละแถว กฎเบื้องหลังทั้งสองแบบ และวิธีเล่น C เมเจอร์ในแต่ละระบบ">
+<meta name="twitter:image" content="https://accordion.sg/images/og-home.jpg">
+<meta name="twitter:image:alt" content="accordion.sg — Accordion Singapore / A&amp;G Academy">
+<meta name="author" content="A&amp;G Academy — Accordion Singapore">
+<meta name="publisher" content="accordion.sg">
+<meta name="geo.region" content="SG">
+<meta name="geo.placename" content="Singapore">
+<meta name="ICBM" content="1.3521, 103.8198">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="../images/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../images/icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../images/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="accordion.sg">
+<meta name="application-name" content="accordion.sg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&amp;display=swap" data-i18n-font>
+<link rel="stylesheet" href="../style.css">
+<style>.article .tw{overflow-x:auto;margin:1.1rem 0 1.5rem}.article table{width:100%;border-collapse:collapse;font-size:.98rem}.article th,.article td{text-align:start;vertical-align:top;padding:9px 14px 9px 0;border-bottom:1px solid var(--hair-l)}.article th{color:var(--ink);font-family:var(--display);font-size:.88rem}</style>
+
+<script>
+window.ACCSG_I18N={"en": {"nav.home": "Home", "nav.about": "A&G Academy", "nav.trio": "Trio de Tango", "nav.shop": "Shop accordions", "nav.lessons": "Lessons", "nav.blog": "Journal", "nav.library": "Score Library", "nav.book": "Book us", "nav.menu": "Menu", "skip": "Skip to content", "foot.tag": "Accordion Singapore · A&G Academy. Performance, teaching and instruments in Singapore.", "foot.explore": "Explore", "foot.journal": "Journal", "foot.touch": "Get in touch", "foot.all": "All articles", "foot.wa": "WhatsApp us", "foot.rights": "© 2026 Accordion Singapore · A&G Academy. All prices in SGD.", "cat.tango": "Tango & Piazzolla", "cat.accordion": "Accordion", "cat.bass": "Double bass", "cat.theory": "Music theory", "cat.buying": "Buying guides", "art.short": "Short answer", "art.faq": "Frequently asked", "art.keep": "Keep reading", "art.read": "min read", "art.published": "Published", "art.by": "by A&G Academy · Accordion Singapore", "art.cta.h": "Learning or buying in Singapore?", "art.cta.p": "A&G Academy teaches accordion, bayan and double bass, and sells the instruments we teach on. Ask us anything — we'd rather talk you out of the wrong instrument than sell you one.", "art.cta.wa": "Ask on WhatsApp", "art.cta.shop": "See instruments", "blog.all": "All", "blog.read": "Read", "lang.label": "Language", "shop.buy": "Buy now", "shop.reserve": "Reserve on WhatsApp", "shop.ask": "Ask first", "shop.bass": "Choose your bass side", "shop.secure": "Secure checkout by Stripe · free delivery in Singapore", "shop.pending": "Card checkout for this model is being set up — reserve it and we'll send a payment link.", "shop.all": "All instruments", "shop.student": "Student", "shop.inter": "Intermediate", "shop.adv": "Advanced & professional", "wa.book": "Hi A&G Academy — I'd like to enquire about a performance.", "wa.enquiry": "Hi A&G Academy — I have an enquiry.", "shop.order": "Order now"}, "th": {"nav.home": "หน้าแรก", "nav.about": "A&G Academy", "nav.trio": "Trio de Tango", "nav.shop": "ร้านแอคคอร์เดียน", "nav.lessons": "คลาสเรียน", "nav.blog": "บทความ", "nav.library": "คลังโน้ตเพลง", "nav.book": "จองการแสดง", "nav.menu": "เมนู", "skip": "ข้ามไปยังเนื้อหา", "foot.tag": "Accordion Singapore · A&G Academy การแสดง การสอน และเครื่องดนตรีในสิงคโปร์", "foot.explore": "สำรวจ", "foot.journal": "บทความ", "foot.touch": "ติดต่อเรา", "foot.all": "บทความทั้งหมด", "foot.wa": "ทัก WhatsApp", "foot.rights": "© 2026 Accordion Singapore · A&G Academy ราคาทั้งหมดเป็นสกุลเงิน SGD", "cat.tango": "แทงโก้และ Piazzolla", "cat.accordion": "แอคคอร์เดียน", "cat.bass": "ดับเบิลเบส", "cat.theory": "ทฤษฎีดนตรี", "cat.buying": "คู่มือการเลือกซื้อ", "art.short": "คำตอบสั้น ๆ", "art.faq": "คำถามที่พบบ่อย", "art.keep": "อ่านต่อ", "art.read": "นาทีในการอ่าน", "art.published": "เผยแพร่เมื่อ", "art.by": "โดย A&G Academy · Accordion Singapore", "art.cta.h": "อยากเรียนหรือซื้อเครื่องดนตรีในสิงคโปร์?", "art.cta.p": "A&G Academy สอนแอคคอร์เดียน บายัน และดับเบิลเบส และขายเครื่องดนตรีรุ่นเดียวกับที่เราใช้สอน ถามเราได้ทุกเรื่อง — เรายอมห้ามคุณไม่ให้ซื้อเครื่องที่ไม่เหมาะ ดีกว่าขายมันให้คุณ", "art.cta.wa": "สอบถามทาง WhatsApp", "art.cta.shop": "ดูเครื่องดนตรี", "blog.all": "ทั้งหมด", "blog.read": "อ่าน", "lang.label": "ภาษา", "shop.buy": "ซื้อเลย", "shop.reserve": "จองทาง WhatsApp", "shop.ask": "สอบถามก่อน", "shop.bass": "เลือกฝั่งเบสของคุณ", "shop.secure": "ชำระเงินอย่างปลอดภัยผ่าน Stripe · จัดส่งฟรีในสิงคโปร์", "shop.pending": "ระบบชำระเงินด้วยบัตรสำหรับรุ่นนี้กำลังอยู่ระหว่างการตั้งค่า — จองไว้ก่อน แล้วเราจะส่งลิงก์ชำระเงินให้", "shop.all": "เครื่องดนตรีทั้งหมด", "shop.student": "สำหรับนักเรียน", "shop.inter": "ระดับกลาง", "shop.adv": "ระดับสูงและมืออาชีพ", "wa.book": "สวัสดี A&G Academy — อยากสอบถามเรื่องการจ้างการแสดง", "wa.enquiry": "สวัสดี A&G Academy — มีเรื่องอยากสอบถาม", "shop.order": "สั่งซื้อเลย"}};window.ACCSG_META={"title": {"th": "โน้ตแอคคอร์เดียนแบบปุ่ม: อธิบายระบบ C และระบบ B"}, "desc": {"th": "โน้ตอยู่ตรงไหนบนแอคคอร์เดียนปุ่มโครมาติก: ระบบ C และระบบ B ทีละแถว กฎเบื้องหลังทั้งสองแบบ และวิธีเล่น C เมเจอร์ในแต่ละระบบ"}};window.ACCSG_LANGS=[["en", "en", "English"], ["es", "es", "Español"], ["fr", "fr", "Français"], ["de", "de", "Deutsch"], ["it", "it", "Italiano"], ["pt", "pt", "Português"], ["ru", "ru", "Русский"], ["zh", "zh-Hans", "简体中文"], ["zh-hant", "zh-Hant", "繁體中文"], ["ja", "ja", "日本語"], ["ko", "ko", "한국어"], ["th", "th", "ไทย"], ["vi", "vi", "Tiếng Việt"], ["id", "id", "Bahasa Indonesia"], ["ms", "ms", "Bahasa Melayu"], ["ta", "ta", "தமிழ்"], ["hi", "hi", "हिन्दी"], ["fil", "fil", "Filipino"], ["ar", "ar", "العربية"]];
+window.ACCSG_PAGE={"lang": "th", "root": "../", "alt": {"en": "../button-accordion-notes-c-system-b-system.html", "es": "../es/button-accordion-notes-c-system-b-system.html", "fr": "../fr/button-accordion-notes-c-system-b-system.html", "de": "../de/button-accordion-notes-c-system-b-system.html", "it": "../it/button-accordion-notes-c-system-b-system.html", "pt": "../pt/button-accordion-notes-c-system-b-system.html", "ru": "../ru/button-accordion-notes-c-system-b-system.html", "zh": "../zh-hans/button-accordion-notes-c-system-b-system.html", "zh-hant": "../zh-hant/button-accordion-notes-c-system-b-system.html", "ja": "../ja/button-accordion-notes-c-system-b-system.html", "ko": "../ko/button-accordion-notes-c-system-b-system.html", "th": "button-accordion-notes-c-system-b-system.html", "vi": "../vi/button-accordion-notes-c-system-b-system.html", "id": "../id/button-accordion-notes-c-system-b-system.html", "ms": "../ms/button-accordion-notes-c-system-b-system.html", "ta": "../ta/button-accordion-notes-c-system-b-system.html", "hi": "../hi/button-accordion-notes-c-system-b-system.html", "fil": "../fil/button-accordion-notes-c-system-b-system.html", "ar": "../ar/button-accordion-notes-c-system-b-system.html"}};
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "โน้ตบนแอคคอร์เดียนแบบปุ่ม: ระบบ C และระบบ B ทำงานอย่างไร", "description": "โน้ตอยู่ตรงไหนบนแอคคอร์เดียนปุ่มโครมาติก: ระบบ C และระบบ B ทีละแถว กฎเบื้องหลังทั้งสองแบบ และวิธีเล่น C เมเจอร์ในแต่ละระบบ", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "inLanguage": "th", "mainEntityOfPage": "https://accordion.sg/th/button-accordion-notes-c-system-b-system.html", "image": "https://accordion.sg/images/og-home.jpg", "author": {"@type": "Organization", "name": "A&G Academy — Accordion Singapore", "url": "https://accordion.sg/"}, "publisher": {"@type": "Organization", "name": "accordion.sg", "url": "https://accordion.sg/"}, "keywords": "button accordion notes, C system accordion, B system accordion, chromatic button accordion layout, button accordion keys chart, bayan notes, C system vs B system", "articleSection": "แอคคอร์เดียน", "citation": ["https://en.wikibooks.org/wiki/Accordion/Print_Version", "https://en.wikipedia.org/wiki/Chromatic_button_accordion", "https://squeezeboxmarketplace.com/blogs/learning-resources/blogs-buying-guides-c-system-vs-b-system-accordion"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ระบบ C หรือระบบ B ดีกว่ากัน?", "acceptedAnswer": {"@type": "Answer", "text": "ไม่มีระบบไหนดีกว่า ทั้งสองเป็นภาพสะท้อนกัน มีช่วงเสียงเท่ากันและตรรกะเดียวกัน เลือกระบบที่ครูของคุณเล่นและร้านใกล้บ้านขาย ซึ่งมักเป็นระบบ C ในยุโรปตะวันตก และระบบ B ในรัสเซียและยุโรปตะวันออก หากเปลี่ยนทีหลังจะต้องเรียนมือขวาใหม่"}}, {"@type": "Question", "name": "แอคคอร์เดียนแบบปุ่มมีมือซ้ายเหมือนเปียโนแอคคอร์เดียนไหม?", "acceptedAnswer": {"@type": "Answer", "text": "โดยทั่วไปใช่ เครื่องส่วนใหญ่ทั้งสองแบบใช้ระบบเบส Stradella ซึ่งมีโน้ตเบสเดี่ยวและคอร์ดสำเร็จรูป เครื่องคอนเสิร์ตบางรุ่นเพิ่มฟรีเบส ซึ่งให้โน้ตเดี่ยวครอบคลุมหลายอ็อกเทฟ"}}, {"@type": "Question", "name": "ผังนี้ใช้กับแอคคอร์เดียนปุ่มแบบไดอะโทนิกได้ไหม?", "acceptedAnswer": {"@type": "Answer", "text": "ไม่ได้ แอคคอร์เดียนไดอะโทนิก หรือที่เรียกว่าเมโลเดียน ให้โน้ตต่างกันเมื่อดันและเมื่อดึง และผังปุ่มขึ้นอยู่กับคีย์ของเครื่อง ผังในหน้านี้ใช้กับแอคคอร์เดียนปุ่มโครมาติก ซึ่งให้โน้ตเดียวกันทั้งสองทิศทาง"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "หน้าแรก", "item": "https://accordion.sg/th/"}, {"@type": "ListItem", "position": 2, "name": "บทความ", "item": "https://accordion.sg/th/blog.html"}, {"@type": "ListItem", "position": 3, "name": "โน้ตบนแอคคอร์เดียนแบบปุ่ม: ระบบ C และระบบ B ทำงานอย่างไร", "item": "https://accordion.sg/th/button-accordion-notes-c-system-b-system.html"}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MDTZJXNQ59"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-MDTZJXNQ59');</script>
+</head>
+<body class="">
+<a class="skip" href="#main" data-t="skip">ข้ามไปยังเนื้อหา</a>
+<header class="nav"><div class="inner">
+  <a class="wordmark" href="index.html">accordion<i>.sg</i></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="navlinks" id="navlinks" aria-label="Main"><a href="index.html" data-t="nav.home">หน้าแรก</a><a href="about.html" data-t="nav.about">A&amp;G Academy</a><a href="trio.html" data-t="nav.trio">Trio de Tango</a><a href="shop-piano.html" data-t="nav.shop">ร้านแอคคอร์เดียน</a><a href="lessons.html" data-t="nav.lessons">คลาสเรียน</a><a href="blog.html" class="active" data-t="nav.blog">บทความ</a><a href="library.html" data-t="nav.library">คลังโน้ตเพลง</a>
+    <label class="langsel"><span class="vh" data-t="lang.label">ภาษา</span>
+      <select id="langsel"><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="it" lang="it">Italiano</option><option value="pt" lang="pt">Português</option><option value="ru" lang="ru">Русский</option><option value="zh" lang="zh-Hans">简体中文</option><option value="zh-hant" lang="zh-Hant">繁體中文</option><option value="ja" lang="ja">日本語</option><option value="ko" lang="ko">한국어</option><option value="th" lang="th" selected>ไทย</option><option value="vi" lang="vi">Tiếng Việt</option><option value="id" lang="id">Bahasa Indonesia</option><option value="ms" lang="ms">Bahasa Melayu</option><option value="ta" lang="ta">தமிழ்</option><option value="hi" lang="hi">हिन्दी</option><option value="fil" lang="fil">Filipino</option><option value="ar" lang="ar">العربية</option></select></label>
+    <a class="btn prim navcta" data-wa-t="wa.book" data-t="nav.book">จองการแสดง</a>
+  </nav>
+</div></header>
+<main id="main"><script>window.ACCSG_ALIAS={};window.ACCSG_SPLIT_ARTICLE=true;</script>
+<section class="hero heroimg dark h-article">
+  <div class="inner" style="grid-template-columns:1fr;padding-bottom:40px">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html" data-t="nav.home">หน้าแรก</a> · <a href="blog.html" data-t="nav.blog">บทความ</a> · <span data-t="cat.accordion">แอคคอร์เดียน</span></nav>
+      <p class="eyebrow peri"><span data-t="cat.accordion">แอคคอร์เดียน</span> · 5 <span data-t="art.read">นาทีในการอ่าน</span></p>
+      <div class="arthead"><div class="lx" data-l="th"><h1>โน้ตบนแอคคอร์เดียนแบบปุ่ม: ระบบ C และระบบ B ทำงานอย่างไร</h1><p class="lead">โน้ตอยู่ตรงไหนบนแอคคอร์เดียนปุ่มโครมาติก: ระบบ C และระบบ B ทีละแถว กฎเบื้องหลังทั้งสองแบบ และวิธีเล่น C เมเจอร์ในแต่ละระบบ</p><div class="artdate">2026-12-30</div><aside class="answer"><p class="eyebrow" data-t="art.short">คำตอบสั้น ๆ</p><p>บนแอคคอร์เดียนปุ่มโครมาติก แต่ละก้าวตามแนวแถวคือคู่สามไมเนอร์ และสามแถวรวมกันมีโน้ตครบสิบสองตัว ในระบบ C แถวนอกสุดมี C, E แฟลต, F ชาร์ป และ A ในระบบ B แถวนอกสุดมี B, D, F และ G ชาร์ป ส่วน C อยู่ในแถวที่สาม ผังทั้งสองแบบเป็นภาพสะท้อนของกันและกัน</p></aside><h2>กฎเบื้องหลังผังทั้งสอง</h2><p>แอคคอร์เดียนปุ่มโครมาติกมีปุ่มมือขวาสามถึงห้าแถว คุณไม่ต้องท่องจำโน้ตสี่สิบกว่าตัว เพราะกฎข้อเดียวให้โน้ตทั้งหมดได้:</p><ul><li>ตามแนวแถว แต่ละปุ่มสูงกว่าปุ่มก่อนหน้าหนึ่งคู่สามไมเนอร์ ซึ่งเท่ากับสามครึ่งเสียง</li><li>จากปุ่มหนึ่งไปยังปุ่มข้างเคียงในแถวถัดไป ห่างกันหนึ่งครึ่งเสียง</li><li>ครบสามแถวก็ได้โน้ตครบสิบสองตัว แล้วรูปแบบจะวนซ้ำ</li></ul><p>คู่สามไมเนอร์สี่คู่รวมกันเป็นหนึ่งอ็อกเทฟ แต่ละแถวจึงมีโน้ตต่างกันเพียงสี่ตัว ซึ่งกลับมาซ้ำแล้วซ้ำเล่าในอ็อกเทฟที่สูงขึ้น หากคำนี้ยังใหม่สำหรับคุณ ให้อ่านเรื่อง<a href="intervals-explained.html">ขั้นคู่เสียง</a>ก่อน</p>
+<h2>โน้ตในแต่ละแถว</h2><p>นับแถวจากด้านนอก เริ่มที่ขอบของแผงปุ่มแล้วไล่เข้าหาลูกหีบ</p><div class="tw"><table><thead><tr><th>แถว</th><th>ระบบ C</th><th>ระบบ B</th></tr></thead><tbody><tr><td>1 นอกสุด</td><td>C, E แฟลต, F ชาร์ป, A</td><td>B, D, F, G ชาร์ป</td></tr><tr><td>2</td><td>C ชาร์ป, E, G, B แฟลต</td><td>B แฟลต, C ชาร์ป, E, G</td></tr><tr><td>3</td><td>D, F, G ชาร์ป, B</td><td>A, C, E แฟลต, F ชาร์ป</td></tr><tr><td>4</td><td>เหมือนแถว 1</td><td>เหมือนแถว 1</td></tr><tr><td>5</td><td>เหมือนแถว 2</td><td>เหมือนแถว 2</td></tr></tbody></table></div><p>ชื่อระบบมาจากแถวนอกสุด: ระบบ C มี C อยู่ที่แถวนั้น และระบบ B มี B ความแตกต่างอยู่ที่ทิศทางของครึ่งเสียง ในระบบ C เสียงจะสูงขึ้นเมื่อขยับจากแถวนอกเข้าด้านใน ในระบบ B เสียงจะสูงขึ้นเมื่อขยับออกด้านนอก นี่คือเหตุผลที่ผู้เล่นบอกว่าทั้งสองระบบเป็น<a href="https://en.wikibooks.org/wiki/Accordion/Print_Version" target="_blank" rel="noopener">ภาพสะท้อนของกันและกัน</a></p>
+<h2>C เมเจอร์ในทั้งสองระบบ</h2><p>บันไดเสียง C เมเจอร์แสดงภาพสะท้อนนี้ได้ชัดเจน แถวที่ใช้สำหรับแต่ละโน้ตมีดังนี้:</p><div class="tw"><table><thead><tr><th>โน้ต</th><th>แถวในระบบ C</th><th>แถวในระบบ B</th></tr></thead><tbody><tr><td>C</td><td>1</td><td>3</td></tr><tr><td>D</td><td>3</td><td>1</td></tr><tr><td>E</td><td>2</td><td>2</td></tr><tr><td>F</td><td>3</td><td>1</td></tr><tr><td>G</td><td>2</td><td>2</td></tr><tr><td>A</td><td>1</td><td>3</td></tr><tr><td>B</td><td>3</td><td>1</td></tr><tr><td>C</td><td>1</td><td>3</td></tr></tbody></table></div><p>ตรงไหนที่ระบบ C ใช้แถวหนึ่ง ระบบ B จะใช้แถวสาม ส่วนแถวสองเหมือนกัน ผู้เล่นระบบหนึ่งมองตรรกะของอีกระบบออกได้ทันที แต่นิ้วยังต้องใช้เวลาหลายเดือนกว่าจะตามทัน</p>
+<h2>ทำไมจึงมีแถวเพิ่ม</h2><p>แถวสี่และแถวห้าไม่ได้เพิ่มโน้ตใหม่ แต่<a href="https://en.wikipedia.org/wiki/Chromatic_button_accordion" target="_blank" rel="noopener">ซ้ำกับสองแถวแรก</a> ทำให้คุณเลือกการใช้นิ้วได้ บนเครื่องสามแถว แต่ละบันไดเสียงต้องมีสามแบบ แบบละหนึ่งแถวเริ่มต้น บนเครื่องห้าแถว คุณใช้รูปมือเดียวแล้วย้ายไปคีย์ใดก็ได้ C เมเจอร์ D แฟลตเมเจอร์ และ D เมเจอร์จึงให้ความรู้สึกเหมือนกัน</p><p>นี่คือเสน่ห์สำคัญของแอคคอร์เดียนแบบปุ่ม บนคีย์บอร์ดเปียโน ทุกคีย์มีรูปมือของตัวเอง แต่บนปุ่ม <a href="transposition-explained.html">การย้ายคีย์</a>เพลงก็แค่เริ่มจากปุ่มอื่น</p>
+<h2>คุณจะได้เจอระบบไหน?</h2><p>ภูมิศาสตร์เป็นตัวกำหนดมากกว่าทฤษฎี ระบบ C เป็นตัวเลือกปกติในยุโรปตะวันตก ส่วนระบบ B เป็นตัวเลือกปกติในรัสเซียและยุโรปตะวันออก <a href="what-is-a-bayan.html">บายัน</a>ของรัสเซียใช้ระบบ B ไม่มีระบบไหนง่ายกว่าหรือก้าวหน้ากว่ากัน เช็กสามข้อนี้ก่อนซื้อ:</p><ul><li>ครูของคุณเล่นระบบไหน?</li><li>หนังสือแบบฝึกและวิดีโอที่คุณจะใช้ทำมาสำหรับระบบไหน?</li><li>ในที่ที่คุณอยู่ คุณลอง ซ่อม และขายต่อเครื่องแบบนี้ในวันหนึ่งได้หรือไม่?</li></ul><p>ที่ A&amp;G Academy ในสิงคโปร์ เราสอนทั้งแอคคอร์เดียนและบายัน จึงควรถามเราก่อนสั่งซื้อเครื่องจากต่างประเทศ หากยังเลือกไม่ได้ระหว่างคีย์กับปุ่ม เริ่มจาก<a href="piano-accordion-vs-button-accordion.html">เปียโนแอคคอร์เดียนหรือแอคคอร์เดียนแบบปุ่ม</a></p>
+<h2>วิธีจำผังปุ่ม</h2><p>เริ่มจากแถวเดียว เล่นไล่ขึ้นลงแล้วฟังคู่สามไมเนอร์ที่ซ้อนต่อกัน ซึ่งมีเสียงกระวนกระวายที่จำได้ง่าย จากนั้นเล่นปุ่มติดกันสามปุ่มข้ามแถว ซึ่งจะได้โน้ตที่ไล่กันทีละครึ่งเสียงสามตัว เมื่อทั้งสองแบบเป็นธรรมชาติแล้ว ให้เล่น C เมเจอร์ตามตารางข้างบน ช้า ๆ โดยให้ลูกหีบเคลื่อนสม่ำเสมอ</p><p>เครื่องจำนวนมากมีบางปุ่มที่ผิวหยาบหรือมีรอยบุ๋ม หาให้เจอว่าบนเครื่องของคุณปุ่มเหล่านั้นคือโน้ตอะไร เพราะคุณมองไม่เห็นมือขวาขณะเล่น และปุ่มเหล่านั้นคือจุดสังเกตของคุณ</p><h2 data-t="art.faq">คำถามที่พบบ่อย</h2><details class="faq"><summary>ระบบ C หรือระบบ B ดีกว่ากัน?</summary><div class="fa"><p>ไม่มีระบบไหนดีกว่า ทั้งสองเป็นภาพสะท้อนกัน มีช่วงเสียงเท่ากันและตรรกะเดียวกัน เลือกระบบที่ครูของคุณเล่นและร้านใกล้บ้านขาย ซึ่งมักเป็นระบบ C ในยุโรปตะวันตก และระบบ B ในรัสเซียและยุโรปตะวันออก หากเปลี่ยนทีหลังจะต้องเรียนมือขวาใหม่</p></div></details><details class="faq"><summary>แอคคอร์เดียนแบบปุ่มมีมือซ้ายเหมือนเปียโนแอคคอร์เดียนไหม?</summary><div class="fa"><p>โดยทั่วไปใช่ เครื่องส่วนใหญ่ทั้งสองแบบใช้ระบบเบส Stradella ซึ่งมีโน้ตเบสเดี่ยวและคอร์ดสำเร็จรูป เครื่องคอนเสิร์ตบางรุ่นเพิ่มฟรีเบส ซึ่งให้โน้ตเดี่ยวครอบคลุมหลายอ็อกเทฟ</p></div></details><details class="faq"><summary>ผังนี้ใช้กับแอคคอร์เดียนปุ่มแบบไดอะโทนิกได้ไหม?</summary><div class="fa"><p>ไม่ได้ แอคคอร์เดียนไดอะโทนิก หรือที่เรียกว่าเมโลเดียน ให้โน้ตต่างกันเมื่อดันและเมื่อดึง และผังปุ่มขึ้นอยู่กับคีย์ของเครื่อง ผังในหน้านี้ใช้กับแอคคอร์เดียนปุ่มโครมาติก ซึ่งให้โน้ตเดียวกันทั้งสองทิศทาง</p></div></details><h2>แหล่งอ้างอิง</h2>
+<ul><li><a href="https://en.wikibooks.org/wiki/Accordion/Print_Version" target="_blank" rel="noopener">Accordion, Wikibooks</a></li><li><a href="https://en.wikipedia.org/wiki/Chromatic_button_accordion" target="_blank" rel="noopener">Chromatic button accordion, Wikipedia</a></li><li><a href="https://squeezeboxmarketplace.com/blogs/learning-resources/blogs-buying-guides-c-system-vs-b-system-accordion" target="_blank" rel="noopener">C System vs B System Accordion, Squeezebox Marketplace</a></li></ul><div class="rel"><p class="eyebrow" data-t="art.keep">อ่านต่อ</p><div class="relgrid"><a class="relcard" href="piano-accordion-vs-button-accordion.html"><span class="eyebrow" data-t="cat.accordion">แอคคอร์เดียน</span><strong>เปียโนแอคคอร์เดียน vs แอคคอร์เดียนแบบปุ่ม</strong></a><a class="relcard" href="what-is-a-bayan.html"><span class="eyebrow" data-t="cat.accordion">แอคคอร์เดียน</span><strong>บายันคืออะไร?</strong></a><a class="relcard" href="diatonic-vs-chromatic-accordion.html"><span class="eyebrow" data-t="cat.accordion">แอคคอร์เดียน</span><strong>แอคคอร์เดียนไดอะโทนิกกับโครมาติก: ต่างกันอย่างไร?</strong></a></div></div></div>
+</div>
+      <p class="byline"><span data-t="art.published">เผยแพร่เมื่อ</span> 2026-12-30 <span data-t="art.by">โดย A&amp;G Academy · Accordion Singapore</span></p>
+    </div>
+  </div>
+  <hr class="lavbar">
+</section>
+<section class="sec">
+  <div class="wrap"><div class="article" id="artbody"></div></div>
+</section>
+<div class="wrap" style="margin-bottom:60px"><div class="panel article">
+  <p style="margin:0 0 10px"><strong data-t="art.cta.h">อยากเรียนหรือซื้อเครื่องดนตรีในสิงคโปร์?</strong></p>
+  <p style="margin:0" data-t="art.cta.p">A&amp;G Academy สอนแอคคอร์เดียน บายัน และดับเบิลเบส และขายเครื่องดนตรีรุ่นเดียวกับที่เราใช้สอน ถามเราได้ทุกเรื่อง — เรายอมห้ามคุณไม่ให้ซื้อเครื่องที่ไม่เหมาะ ดีกว่าขายมันให้คุณ</p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+    <a class="btn prim" data-wa-t="wa.enquiry" data-t="art.cta.wa">สอบถามทาง WhatsApp</a>
+    <a class="btn" href="shop-piano.html" data-t="art.cta.shop">ดูเครื่องดนตรี</a>
+    <a class="btn" href="lessons.html" data-cta="lessons" data-t="nav.lessons">คลาสเรียน</a>
+  </div>
+</div></div></main>
+<footer>
+  <div class="wrap cols">
+    <div><a class="wordmark" style="color:#fff" href="index.html">accordion<i>.sg</i></a>
+      <p style="margin-top:12px;font-size:.9rem;max-width:34ch" data-t="foot.tag">Accordion Singapore · A&amp;G Academy การแสดง การสอน และเครื่องดนตรีในสิงคโปร์</p></div>
+    <div><h4 data-t="foot.explore">สำรวจ</h4><a href="about.html" data-t="nav.about">A&amp;G Academy</a><a href="trio.html" data-t="nav.trio">Trio de Tango</a><a href="lessons.html" data-t="nav.lessons">คลาสเรียน</a><a href="shop-piano.html" data-t="nav.shop">ร้านแอคคอร์เดียน</a><a href="library.html" data-t="nav.library">คลังโน้ตเพลง</a></div>
+    <div><h4 data-t="foot.journal">บทความ</h4><a href="blog.html" data-t="foot.all">บทความทั้งหมด</a><a href="blog.html?c=tango" data-t="cat.tango">แทงโก้และ Piazzolla</a><a href="blog.html?c=accordion" data-t="cat.accordion">แอคคอร์เดียน</a><a href="blog.html?c=bass" data-t="cat.bass">ดับเบิลเบส</a><a href="blog.html?c=theory" data-t="cat.theory">ทฤษฎีดนตรี</a><a href="blog.html?c=buying" data-t="cat.buying">คู่มือการเลือกซื้อ</a></div>
+    <div><h4 data-t="foot.touch">ติดต่อเรา</h4><a data-wa-t="wa.enquiry" data-t="foot.wa">ทัก WhatsApp</a><a href="mailto:hello@accordion.sg">hello@accordion.sg</a><a href="https://www.youtube.com/@AlexFarseev" rel="noopener" target="_blank">YouTube</a><a href="https://www.instagram.com/accosg/" rel="noopener" target="_blank">Instagram</a></div>
+  </div>
+  <div class="wrap fine" data-t="foot.rights">© 2026 Accordion Singapore · A&amp;G Academy ราคาทั้งหมดเป็นสกุลเงิน SGD</div>
+</footer>
+<script src="../script.js"></script>
+</body></html>

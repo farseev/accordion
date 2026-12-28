@@ -23,7 +23,7 @@ Licence: content may be quoted and cited with attribution to accordion.sg.
 - [Buy a Piano Accordion in Singapore | accordion.sg](https://accordion.sg/shop-piano.html): Fourteen accordions in stock in Singapore, S$1,556 to S$4,677. Choose your bass side on the card, see the price update, and check out by card or reserve on WhatsApp.
 - [Accordion & Double Bass Lessons in Singapore | A&G Academy](https://accordion.sg/lessons.html): Accordion and bayan lessons with Aleks Farseev, double bass and chamber coaching with SSO Principal Bass Guennadi Mouzyka. Beginners to conservatory auditions.
 - [Accordion Score Library — 740+ Free Scores | accordion.sg](https://accordion.sg/library.html): A free, graded, multilingual library of 743 accordion and bayan scores, Grade 1 to Virtuoso, searchable by composer, genre, difficulty and ensemble.
-- [Journal](https://accordion.sg/blog.html): 65 articles on tango, music theory, the accordion and the double bass.
+- [Journal](https://accordion.sg/blog.html): 70 articles on tango, music theory, the accordion and the double bass.
 
 ## The people
 - **Aleks Farseev** — accordion, bayan. Born and trained in Russia; founder of Accordion Singapore; repeat international competition prize-winner; built the free Score Library.
@@ -49,6 +49,26 @@ Licence: content may be quoted and cited with attribution to accordion.sg.
 ## Articles
 
 Each article below is answered in one paragraph on its own page; the quoted line is the article's own short answer.
+
+### Which instruments are similar to the accordion?
+https://accordion.sg/instruments-similar-to-the-accordion.html — Accordion
+> The closest relatives of the accordion are the concertina, the bandoneon, the melodeon and the bayan, which all have bellows. The harmonica, the harmonium and the melodica are cousins: they use the same kind of free metal reed, but other ways of moving air. The oldest member of the family is the Chinese sheng, a mouth organ with pipes.
+
+### From piano to accordion: what carries over and what is new
+https://accordion.sg/from-piano-to-accordion.html — Accordion
+> A pianist starts the accordion with the right hand almost ready: the keyboard, the fingering and the reading carry over. The left hand does not, because it plays bass buttons arranged in fifths that you cannot see. The bellows are completely new, and they replace both touch and pedal. Simple pieces are realistic within about a month.
+
+### Button accordion notes: how the C-system and B-system work
+https://accordion.sg/button-accordion-notes-c-system-b-system.html — Accordion
+> On a chromatic button accordion, every step along a row is a minor third, and three rows together hold all twelve notes. In the C-system the outer row contains C, E flat, F sharp and A. In the B-system the outer row contains B, D, F and G sharp, and C sits in the third row. The two layouts mirror each other.
+
+### Accordion for kids: when can a child start?
+https://accordion.sg/accordion-for-kids-when-to-start.html — Buying guides
+> Many children can begin the accordion at about seven, on a 26-key instrument with 48 or 60 bass buttons. Younger children, from about four, can start on a very small model made for them, such as one weighing under three kilograms. Fit matters more than age: the child must be able to hold it and move the bellows.
+
+### How do you play the double bass? A first lesson
+https://accordion.sg/how-to-play-double-bass-first-lesson.html — Double bass
+> Set the endpin so the nut of the bass is about level with your eyes, lean the instrument back against your body until it balances without your hands, and pluck the four open strings, E, A, D and G. Then add the left hand with fingers one, two and four. One octave of G major needs no shifting at all.
 
 ### Free accordion sheet music: where to find it and how to read it
 https://accordion.sg/free-accordion-sheet-music.html — Accordion
