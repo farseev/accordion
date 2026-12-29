@@ -125,23 +125,23 @@ const CATALOGUE = [
     variants:[{label:"B griff", price:5000},{label:"C griff", price:5000}] },
 
   { id:"btn-kr-52-60-white", kind:"button", options:"reeds", systems:["B griff","C griff"], lead:1, img:"btn-kr-52-60-white.jpg", brand:"Accomate", name:"52 / 60 · white", tier:"intermediate",
-    origin:"Korea", keys:"52 treble buttons · 4 rows", bass:"60 bass buttons", reeds:"2 or 3 treble reeds · 3 registers",
-    blurb:"Korean-built, in white pearl with a cut-out fan grille and matching bellows. Four rows and 60 basses keep the body compact. Choose two or three treble reeds below.",
+    origin:"Korea", keys:"52 treble buttons · 4 rows", bass:"60 bass buttons", reeds:"2 treble reeds · 3 registers",
+    blurb:"Korean-built, in white pearl with a cut-out fan grille and matching bellows. Four rows and 60 basses keep the body compact. Pictured with two treble reeds; also available with three.",
     variants:[{label:"2 reeds", price:5000},{label:"3 reeds", price:5500}] },
 
   { id:"btn-kr-52-60-red", kind:"button", options:"reeds", systems:["B griff","C griff"], lead:1, img:"btn-kr-52-60-red.jpg", brand:"Accomate", name:"52 / 60 · red", tier:"intermediate",
-    origin:"Korea", keys:"52 treble buttons · 4 rows", bass:"60 bass buttons", reeds:"2 or 3 treble reeds · 3 registers",
-    blurb:"The same Korean-built four-row in red pearl, with red bellows. Choose two or three treble reeds below.",
+    origin:"Korea", keys:"52 treble buttons · 4 rows", bass:"60 bass buttons", reeds:"2 treble reeds · 3 registers",
+    blurb:"The same Korean-built four-row in red pearl, with red bellows. Pictured with two treble reeds; also available with three.",
     variants:[{label:"2 reeds", price:5000},{label:"3 reeds", price:5500}] },
 
   { id:"btn-kr-75-96-white", kind:"button", options:"reeds", systems:["B griff","C griff"], lead:1, img:"btn-kr-75-96-white.jpg", brand:"Accomate", name:"75 / 96 · white", tier:"advanced",
-    origin:"Korea", keys:"75 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"2 or 3 treble reeds · 3 registers · 2 bass registers",
-    blurb:"Korean-built, with five rows, 96 basses and two bass registers. White pearl with chrome bars across the grille. Choose two or three treble reeds below.",
+    origin:"Korea", keys:"75 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"2 treble reeds · 3 registers · 2 bass registers",
+    blurb:"Korean-built, with five rows, 96 basses and two bass registers. White pearl with chrome bars across the grille. Pictured with two treble reeds; also available with three.",
     variants:[{label:"2 reeds", price:5000},{label:"3 reeds", price:5500}] },
 
   { id:"btn-kr-76-96-red", kind:"button", options:"reeds", systems:["B griff","C griff"], lead:1, img:"btn-kr-76-96-red.jpg", brand:"Accomate", name:"76 / 96 · red", tier:"advanced",
-    origin:"Korea", keys:"76 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"2 or 3 treble reeds · 3 registers · 2 bass registers",
-    blurb:"Korean-built, with five rows, 96 basses and two bass registers. Red pearl with a sunburst grille. Choose two or three treble reeds below.",
+    origin:"Korea", keys:"76 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"2 treble reeds · 3 registers · 2 bass registers",
+    blurb:"Korean-built, with five rows, 96 basses and two bass registers. Red pearl with a sunburst grille. Pictured with two treble reeds; also available with three.",
     variants:[{label:"2 reeds", price:5000},{label:"3 reeds", price:5500}] },
 
   { id:"cooperfisa-armoniosa-96", kind:"button", options:"system", lead:0, img:"cooperfisa-armoniosa-96.jpg", brand:"Cooperfisa", name:"Armoniosa 96", tier:"italian advanced",
