@@ -16,75 +16,90 @@ const SITE = {
      tier      filter group(s), space separated; the first one is the badge unless `badge` is set
      lead      weeks until it is with the customer = supplier estimate + 1 week shipping
                1 = ready to ship, 0 = ask us for the date
+     read      Journal articles worth reading first (their titles come from the reading list on the page)
+     play      Score Library filter for music that suits the instrument
      variants  label + price; `img` swaps the photo when that option is chosen (B / C button layout)
      options   what the toggles choose: "bass" (default), "voice" or "system"            */
 const CATALOGUE = [
   { id:"as-26-48-60-2b", lead:5, img:"as-26-48-60-2b.jpg", brand:"Accordions Singapore", name:"26 / 48–60 / 2 / B", tier:"student",
     origin:"China", keys:"26 treble keys", bass:"48 or 60 bass buttons", reeds:"2 treble reeds · 3 registers",
     blurb:"The lightest instrument we sell. Choose the bass side below: it changes the weight, which matters more than anything else for a small player.",
+    read:["accordion-for-kids-when-to-start", "accordion-size-and-weight-guide", "how-to-play-accordion-first-lesson"], play:"grade=2,3&bass=standard",
     variants:[{label:"48 bass", price:1919},
               {label:"60 bass", price:1919}] },
 
   { id:"as-26-60-2a", lead:5, img:"as-26-60-2a.jpg", brand:"Accordions Singapore", name:"26 / 60 / 2 / A", tier:"student",
     origin:"China", keys:"26 treble keys", bass:"60 bass buttons", reeds:"2 treble reeds · 3 registers",
     blurb:"Small enough for a seven-year-old to hold properly, honest enough to take a Grade 1–3 exam on.",
+    read:["accordion-for-kids-when-to-start", "how-to-play-accordion-first-lesson"], play:"grade=2,3&bass=standard",
     variants:[{label:"60 bass", price:1949}] },
 
   { id:"hohner-bravo-26", lead:4, img:"hohner-bravo-26.jpg", brand:"Hohner", name:"Bravo 26", tier:"student",
     origin:"China", keys:"26 treble keys", bass:"48 or 60 bass buttons", reeds:"2 treble reeds · 3 registers",
     blurb:"Hohner's entry Bravo. Tell us the player's age and height and we'll tell you which bass side to take.",
+    read:["hohner-accordions-explained", "accordion-for-kids-when-to-start"], play:"grade=2,3&bass=standard",
     variants:[{label:"48 bass", price:2919},
               {label:"60 bass", price:2919}] },
 
   { id:"as-34-60-2a", lead:4, img:"as-34-60-2a.jpg", brand:"Accordions Singapore", name:"34 / 60 / 2 / A", tier:"student",
     origin:"China", keys:"34 treble keys", bass:"60 bass buttons", reeds:"2 treble reeds · 3 registers",
     blurb:"Full-length keys on a two-reed body — more range than a 26 without the weight of a three-reed instrument. In red, white, blue or black.",
+    read:["accordion-size-and-weight-guide", "accordion-bass-system-stradella-explained"], play:"grade=2,3&bass=standard",
     variants:[{label:"60 bass", price:2489}] },
 
   { id:"as-30-60-2a", lead:1, img:"as-30-60-2a.jpg", brand:"Accordions Singapore", name:"30 / 60 / 2 / A", tier:"student",
     origin:"Korea", keys:"30 treble keys", bass:"60 bass buttons", reeds:"2 treble reeds · 3 registers",
     blurb:"Korean-built: noticeably quieter action and a rounder tone. Our usual recommendation for an adult beginner. Ready now in blue.",
+    read:["learning-accordion-as-an-adult", "from-piano-to-accordion"], play:"grade=2,3&bass=standard",
     variants:[{label:"60 bass", price:2625}] },
 
   { id:"as-34-60-3a", lead:5, img:"as-34-60-3a.jpg", brand:"Accordions Singapore", name:"34 / 60 / 3 / A", tier:"intermediate",
     origin:"China", keys:"34 treble keys", bass:"60 bass buttons", reeds:"3 treble reeds · 5 registers",
     blurb:"A third reed and five registers — the first instrument that can colour a piece rather than just play it.",
+    read:["accordion-registers-explained", "accordion-tuning-musette-dry-swing"], play:"grade=4,5&bass=standard",
     variants:[{label:"60 bass", price:2519}] },
 
   { id:"as-34-72-3b", lead:5, img:"as-34-72-3b.jpg", brand:"Accordions Singapore", name:"34 / 72 / 3 / B", tier:"intermediate",
     origin:"China", keys:"34 treble keys", bass:"72 bass buttons", reeds:"3 treble reeds · 5 registers",
     blurb:"Twelve extra bass buttons open up the keys most folk and tango arrangements actually sit in.",
+    read:["accordion-bass-system-stradella-explained", "circle-of-fifths-explained"], play:"grade=4,5&bass=standard",
     variants:[{label:"72 bass", price:2559}] },
 
   { id:"hohner-bravo-34-72", lead:1, img:"hohner-bravo-34-72.jpg", brand:"Hohner", name:"Bravo 34 / 72", tier:"intermediate",
     origin:"China", keys:"34 treble keys", bass:"72 bass buttons", reeds:"3 treble reeds · 5 registers · 2 bass registers",
     blurb:"The mid Bravo. Hohner reeds and a proper register set at a price that still makes sense for an exam student. Ready now in red or blue.",
+    read:["hohner-accordions-explained", "accordion-registers-explained"], play:"grade=4,5&bass=standard",
     variants:[{label:"72 bass", price:3259}] },
 
   { id:"as-37-80-3a", lead:1, img:"as-37-80-3a.jpg", brand:"Accordions Singapore", name:"37 / 80 / 3 / A", tier:"intermediate",
     origin:"Korea", keys:"37 treble keys", bass:"80 bass buttons", reeds:"3 treble reeds · 7 registers · 3 bass registers",
     blurb:"Korean-built, seven registers, 80 basses. Close to a full-size instrument but meaningfully lighter to stand with. Ready now in red or white.",
+    read:["accordion-registers-explained", "accordion-repertoire-by-grade"], play:"grade=4,5&bass=standard",
     variants:[{label:"80 bass", price:3655}] },
 
   { id:"hohner-mycolor-34-72", lead:8, img:"hohner-mycolor-34-72.jpg", brand:"Hohner", name:"MyColor 34 / 72", tier:"intermediate",
     origin:"China", keys:"34 treble keys", bass:"72 bass buttons", reeds:"3 treble reeds · 5 registers · 2 bass registers",
     blurb:"The one students actually want to carry to class. Same Hohner voicing, finished in colour.",
+    read:["hohner-accordions-explained", "accordion-registers-explained"], play:"grade=4,5&bass=standard",
     variants:[{label:"72 bass", price:3941}] },
 
   { id:"hohner-bravo-34-80", lead:0, img:"hohner-bravo-34-80.jpg", brand:"Hohner", name:"Bravo 37 / 80–96", tier:"advanced",
     origin:"China", keys:"37 treble keys", bass:"80 or 96 bass buttons", reeds:"3 treble reeds · 7 registers · 3 bass registers",
     blurb:"Seven treble registers and a full bass register set. The step where exam repertoire stops fighting you.",
+    read:["accordion-repertoire-by-grade", "hohner-accordions-explained"], play:"grade=6,7,8&bass=standard",
     variants:[{label:"80 bass", price:4157},
               {label:"96 bass", price:4157}] },
 
   { id:"hohner-bravo-41-120", lead:0, img:"hohner-bravo-41-120.jpg", brand:"Hohner", name:"Bravo 41 / 120", tier:"advanced",
     origin:"China", keys:"41 treble keys", bass:"120 bass buttons", reeds:"3 treble reeds · 7 registers · 3 bass registers",
     blurb:"Full-size, full bass. What you buy once, for conservatory study and paid work.",
+    read:["accordion-in-classical-music", "accordion-repertoire-by-grade"], play:"grade=6,7,8&bass=standard",
     variants:[{label:"120 bass", price:4677}] },
 
   { id:"accomate-orchestra", options:"voice", lead:1, img:"accomate-orchestra.jpg", brand:"Accormate", name:"Orchestra", tier:"orchestra",
     origin:"China", keys:"32 treble keys", bass:"No bass keyboard — built for orchestra playing", reeds:"Reed range (Soprano, Alto, Tenor, Bass) specified at check-in",
     blurb:"An orchestra accordion: treble side only, so it sits inside an ensemble rather than accompanying itself. Tell us which voice you are covering and we set the reed range to match. Ready now in red.",
+    read:["how-does-an-accordion-work", "how-to-read-sheet-music-from-scratch"], play:"ensemble=ensemble,trio,quartet,quintet",
     variants:[{label:"Soprano", price:2489},
               {label:"Alto", price:2489},
               {label:"Tenor", price:2489},
@@ -93,6 +108,7 @@ const CATALOGUE = [
   { id:"tombo-orchestra", options:"voice", lead:1, img:"tombo-orchestra.jpg", brand:"TOMBO", name:"Orchestra", tier:"orchestra",
     origin:"China", keys:"32 treble keys", bass:"No bass keyboard — built for orchestra playing", reeds:"Reed range (Soprano, Alto, Tenor, Bass) specified at check-in",
     blurb:"The step up in the orchestra range. Same treble-only layout, a firmer action and a tone that carries better across a full section.",
+    read:["how-does-an-accordion-work", "how-to-read-sheet-music-from-scratch"], play:"ensemble=ensemble,trio,quartet,quintet",
     variants:[{label:"Soprano", price:3174},
               {label:"Alto", price:3174},
               {label:"Tenor", price:3174},
@@ -102,56 +118,67 @@ const CATALOGUE = [
   { id:"btn-62-60-blue", kind:"button", options:"system", lead:1, img:"btn-62-60-blue.jpg", brand:"Accordions Singapore", name:"62 / 60 · five-row", tier:"student",
     origin:"China", keys:"62 treble buttons · 5 rows", bass:"60 bass buttons", reeds:"Ask us for the reed set",
     blurb:"The way in. Five rows under the right hand and a light 60-bass body, so the fingering you learn here carries straight up to a full-size instrument.",
+    read:["button-accordion-notes-c-system-b-system", "piano-accordion-vs-button-accordion"], play:"grade=2,3&bass=standard",
     variants:[{label:"B griff", price:1889},{label:"C griff", price:1889, img:"btn-62-60-blue-c.jpg"}] },
 
   { id:"btn-48-60-blue", kind:"button", options:"system", lead:1, img:"btn-48-60-blue.jpg", brand:"Accordions Singapore", name:"48 / 60 · four-row", tier:"student",
     origin:"China", keys:"48 treble buttons · 4 rows", bass:"60 bass buttons", reeds:"Ask us for the reed set",
     blurb:"Four rows, a metal grille and a compact 60-bass body. Easy to carry to class and quick to get your hand around.",
+    read:["button-accordion-notes-c-system-b-system", "how-to-play-accordion-first-lesson"], play:"grade=2,3&bass=standard",
     variants:[{label:"B griff", price:2149},{label:"C griff", price:2149, img:"btn-48-60-blue-c.jpg"}] },
 
   { id:"btn-62-60-red", kind:"button", options:"system", lead:1, img:"btn-62-60-red.jpg", brand:"Accordions Singapore", name:"62 / 60 · three registers", tier:"intermediate",
     origin:"China", keys:"62 treble buttons · 5 rows", bass:"60 bass buttons", reeds:"3 treble registers",
     blurb:"Three register switches and five rows: enough colour for exam pieces in a body that is still easy to hold. Also comes with a metal grille, in black or red, at the same price. Ask us for photos.",
+    read:["button-accordion-notes-c-system-b-system", "accordion-registers-explained"], play:"grade=4,5&bass=standard",
     variants:[{label:"B griff", price:2600},{label:"C griff", price:2600, img:"btn-62-60-red-c.jpg"}] },
 
   { id:"btn-70-96-120-3", kind:"button", options:"system", lead:4, img:"btn-70-96-120-3.jpg", brand:"Accordions Singapore", name:"70 / 96–120 / 3", tier:"intermediate",
     origin:"China", keys:"70 treble buttons · 5 rows", bass:"96 or 120 bass buttons", reeds:"3 treble reeds",
     blurb:"The full-size step up: three treble reeds and 70 buttons, with 96 or 120 basses at the same price.",
+    read:["button-accordion-notes-c-system-b-system", "accordion-bass-system-stradella-explained"], play:"grade=4,5&bass=standard",
     variants:[{label:"B griff", price:3000},{label:"C griff", price:3000, img:"btn-70-96-120-3-c.jpg"}] },
 
   { id:"hohner-nova-iii-96", kind:"button", options:"system", lead:4, img:"hohner-nova-iii-96.jpg", brand:"Hohner", name:"Nova III 96", tier:"advanced",
     origin:"China", keys:"72 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"3 treble reeds · 5 registers · 3 bass registers",
     blurb:"Hohner's compact 96-bass chromatic: three reeds and five registers at 7.6 kg. In black or white.",
+    read:["button-accordion-notes-c-system-b-system", "hohner-accordions-explained"], play:"grade=6,7,8&bass=standard",
     variants:[{label:"B griff", price:5000},{label:"C griff", price:5000}] },
 
   { id:"btn-kr-52-60-white", kind:"button", options:"system", lead:1, img:"btn-kr-52-60-white.jpg", brand:"Accomate", name:"52 / 60 / 2 · white", tier:"intermediate",
     origin:"Korea", keys:"52 treble buttons · 4 rows", bass:"60 bass buttons", reeds:"2 treble reeds · 3 registers",
     blurb:"Korean-built, in white pearl with a cut-out fan grille and matching bellows. Two treble reeds, four rows and 60 basses keep the body compact.",
+    read:["button-accordion-notes-c-system-b-system", "accordion-registers-explained"], play:"grade=4,5&bass=standard",
     variants:[{label:"B griff", price:5000, img:"btn-kr-52-60-white-b.jpg"},{label:"C griff", price:5000}] },
 
   { id:"btn-kr-52-60-red", kind:"button", options:"system", lead:1, img:"btn-kr-52-60-red.jpg", brand:"Accomate", name:"52 / 60 / 2 · red", tier:"intermediate",
     origin:"Korea", keys:"52 treble buttons · 4 rows", bass:"60 bass buttons", reeds:"2 treble reeds · 3 registers",
     blurb:"The same Korean-built, two-reed four-row in red pearl, with red bellows.",
+    read:["button-accordion-notes-c-system-b-system", "accordion-tuning-musette-dry-swing"], play:"grade=4,5&bass=standard",
     variants:[{label:"B griff", price:5000, img:"btn-kr-52-60-red-b.jpg"},{label:"C griff", price:5000}] },
 
   { id:"btn-kr-75-96-white", kind:"button", options:"system", lead:1, img:"btn-kr-75-96-white.jpg", brand:"Accomate", name:"75 / 96 / 2 · white", tier:"advanced",
     origin:"Korea", keys:"75 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"2 treble reeds · 3 registers · 2 bass registers",
     blurb:"Korean-built, with two treble reeds, five rows, 96 basses and two bass registers. White pearl with chrome bars across the grille.",
+    read:["button-accordion-notes-c-system-b-system", "what-is-a-bayan"], play:"grade=6,7,8&bass=standard",
     variants:[{label:"B griff", price:5500},{label:"C griff", price:5500, img:"btn-kr-75-96-white-c.jpg"}] },
 
   { id:"btn-kr-76-96-red", kind:"button", options:"system", lead:1, img:"btn-kr-76-96-red.jpg", brand:"Accomate", name:"76 / 96 / 2 · red", tier:"advanced",
     origin:"Korea", keys:"76 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"2 treble reeds · 3 registers · 2 bass registers",
     blurb:"Korean-built, with two treble reeds, five rows, 96 basses and two bass registers. Red pearl with a sunburst grille.",
+    read:["button-accordion-notes-c-system-b-system", "accordion-in-classical-music"], play:"grade=6,7,8&bass=standard",
     variants:[{label:"B griff", price:5500},{label:"C griff", price:5500, img:"btn-kr-76-96-red-c.jpg"}] },
 
   { id:"cooperfisa-armoniosa-96", kind:"button", options:"system", lead:0, img:"cooperfisa-armoniosa-96.jpg", brand:"Cooperfisa", name:"Armoniosa 96", tier:"italian advanced",
     origin:"Italy", keys:"77 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"2 treble reeds · light tremolo",
     blurb:"Italian-built: our top class for build quality. Two treble reeds with a light tremolo, registers at the back, and a blue pearl finish.",
+    read:["button-accordion-notes-c-system-b-system", "accordion-tuning-musette-dry-swing", "accordion-care-humidity-singapore"], play:"grade=6,7,8&bass=standard",
     variants:[{label:"B griff", price:6200},{label:"C griff", price:6200, img:"cooperfisa-armoniosa-96-c.jpg"}] },
 
   { id:"cooperfisa-italia-3", kind:"button", options:"system", lead:0, img:"cooperfisa-italia-3.jpg", brand:"Cooperfisa", name:"67 / 3 · five registers", tier:"italian advanced",
     origin:"Italy", keys:"67 treble buttons · 5 rows", bass:"6-row bass keyboard", reeds:"3 treble reeds · 5 registers",
     blurb:"Italian-built, with a third reed and five registers for more colour. White, with a red-backed grille.",
+    read:["button-accordion-notes-c-system-b-system", "accordion-care-humidity-singapore", "accordion-registers-explained"], play:"grade=6,7,8&bass=standard",
     variants:[{label:"B griff", price:9650},{label:"C griff", price:9650}] }
 ];
 
@@ -185,6 +212,15 @@ const leadText = (n) => n===1 ? T("shop.ready","Ready to ship · about 1 week")
   : n ? T("shop.lead","To order · about {n} weeks").replace("{n}", n)
       : T("shop.leadask","To order · ask us for the delivery date");
 
+/* links from a card into the Journal and the Score Library. Titles (already in the page language)
+   and addresses are read from the page's own reading lists: a[data-a="<article>"] */
+function readHTML(p){
+  const li = (p.read||[]).map(k=>document.querySelector(`a[data-a="${k}"]`)).filter(Boolean)
+    .map(a=>`<li><a href="${a.getAttribute("href")}">${a.innerHTML}</a></li>`).join("");
+  const play = p.play ? `<a class="play" href="library.html?${p.play}"><span data-k="shop.play" data-fb="Scores to play on it">${T("shop.play","Scores to play on it")}</span></a>` : "";
+  return li || play ? `<div class="cardread"><span class="lab" data-k="shop.read" data-fb="Read first">${T("shop.read","Read first")}</span><ul>${li}</ul>${play}</div>` : "";
+}
+
 function cardHTML(p){
   const opts = p.variants.map((v,i)=>
     `<button class="opt${i===0?" on":""}" data-i="${i}" type="button">${v.label}</button>`).join("");
@@ -207,6 +243,7 @@ function cardHTML(p){
         ${spec("shop.reeds","Reeds",p.reeds)}
         ${button ? spec("shop.sys","System","B griff / C griff") : ""}
       </ul>
+      ${readHTML(p)}
       ${p.variants.length > 1 ? `<div class="optlabel">${T(...PICK[p.options||"bass"])}</div><div class="opts">${opts}</div>` : ""}
       <div class="lead${p.lead===1?" now":""}">${leadText(p.lead)}</div>
       <div class="priceline"><span class="price">$<span class="pval">${sgd(p.variants[0].price)}</span></span><span class="cur">SGD</span></div>
@@ -235,7 +272,9 @@ function syncCard(card, p){
 function buildShop(host){
   if(!host) return;
   const list = CATALOGUE.filter(p => (p.kind||"piano") === (host.dataset.kind||"piano"));
-  host.innerHTML = list.map(cardHTML).join("");
+  const levels = [...host.querySelectorAll("[data-level]")];       // learning sections, one per grade
+  if(levels.length) levels.forEach(l=>{ l.querySelector(".shopgrid").innerHTML = list.filter(p=>p.tier.split(" ")[0]===l.dataset.level).map(cardHTML).join(""); });
+  else host.innerHTML = list.map(cardHTML).join("");
 
   list.forEach(p=>{
     const card = host.querySelector(`[data-id="${p.id}"]`);
@@ -254,7 +293,13 @@ function buildShop(host){
     host.querySelectorAll(".prod").forEach(c=>{
       c.style.display = (tv==="all" || c.dataset.tier.split(" ").includes(tv)) ? "" : "none";
     });
+    levels.forEach(l=>{ l.hidden = ![...l.querySelectorAll(".prod")].some(c=>c.style.display!=="none"); });
   }));
+
+  /* links from articles and the library: ?m=<model id> scrolls to that card, ?tier=<level> filters */
+  const q = new URLSearchParams(location.search), m = q.get("m") && host.querySelector(`[data-id="${CSS.escape(q.get("m"))}"]`);
+  if(q.get("tier") && tiers){ const b = tiers.querySelector(`[data-tier="${CSS.escape(q.get("tier"))}"]`); if(b){ b.click(); setTimeout(()=>tiers.scrollIntoView({block:"start"}),60); } }
+  if(m){ m.classList.add("found"); const go = ()=>m.scrollIntoView({block:"center"}); setTimeout(go,60); addEventListener("load",()=>setTimeout(go,120),{once:true}); }
 }
 
 /* ------------------------------------------------- click-to-load YouTube */
@@ -269,8 +314,8 @@ function lazyVideos(){
   });
 }
 
-function buildAllShops(){ document.querySelectorAll("#shop,.shopgrid").forEach(h=>{ if(!h.dataset.built){h.dataset.built="1"; buildShop(h);} }); }
-function relabelShops(){ document.querySelectorAll("#shop,.shopgrid").forEach(host=>{
+function buildAllShops(){ document.querySelectorAll("#shop,[data-kind]").forEach(h=>{ if(!h.dataset.built){h.dataset.built="1"; buildShop(h);} }); }
+function relabelShops(){ document.querySelectorAll("#shop,[data-kind]").forEach(host=>{
   host.querySelectorAll(".prod").forEach(card=>{
     const p = CATALOGUE.find(x=>x.id===card.dataset.id); if(!p) return;
     syncCard(card,p);

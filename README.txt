@@ -48,6 +48,15 @@ Leave accordion_pdfs/ in the repo exactly as it is — this package deliberately
 does not contain it, so it cannot overwrite your files. The library reads from
 accordion_pdfs/ next to index.html, using the filenames in scores-data.js.
 
+Links between articles, shop, scores and videos
+------------------------------------------------
+tools/crosslinks.py holds the whole map: for every article, what to read next, which
+accordions and scores to show, and which video. After adding an article or changing the
+map run:  python3 tools/crosslinks.py && python3 tools/i18n.py build
+An article that is not in the map gets the default links of its category. Shop cards take
+their articles from `read` and their score filter from `play` in script.js; score cards
+choose theirs in storiesOf() in scores.js.
+
 Languages
 ---------
 English pages live in the root and are the source. Every other language is a

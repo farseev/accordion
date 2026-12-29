@@ -530,3 +530,109 @@ body.stage .nav.navfold .navlinks a{border-color:var(--hair-d-soft)}
 .nav.navfold .langsel select{width:100%;max-width:none;padding:12px 10px;font-size:.95rem}
 /* the off-screen skip link must hang off the reading start, or Arabic pages scroll sideways */
 [dir=rtl] .skip:not(:focus){left:auto;right:-9999px}
+
+/* ---------------------------------------------------------------- cross-links
+   Journal <-> shop <-> Score Library <-> videos. Markup comes from tools/crosslinks.py */
+.readlist{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:.92rem;line-height:1.35}
+.readlist li{margin:0;padding-inline-start:18px;position:relative}
+.readlist li::before{content:"";position:absolute;inset-inline-start:0;top:.5em;width:8px;height:2px;background:var(--peri)}
+.readlist a{color:var(--ink);text-decoration:underline;text-decoration-color:rgba(143,132,203,.55);text-underline-offset:3px}
+.readlist a:hover{text-decoration-color:var(--ink)}
+.readnext{margin-top:18px}
+.readnext>.eyebrow{margin:0 0 10px}
+.card .readnext,.vidmeta .readnext{padding-top:16px;border-top:1px solid var(--hair-l)}
+.heroimg.dark .vidmeta .readnext{border-color:rgba(255,255,255,.2)}
+.heroimg.dark .readlist a{color:#fff}
+.heroimg.dark .readlist a:hover{text-decoration-color:#fff}
+.xlmore,.article .xlmore{margin:12px 0 0;font-size:.88rem;font-weight:600}
+.xlmore a,.article .xlmore a{color:#6558ad}
+.xlscores{list-style:none;margin:0;padding:0;font-size:.92rem;line-height:1.35}
+.xlscores li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin:0;padding:9px 0;border-bottom:1px solid var(--hair-l)}
+.xlscores a{color:var(--ink);text-decoration:none}
+.xlscores strong{display:block;font-weight:600;text-decoration:underline;text-decoration-color:rgba(143,132,203,.55);text-underline-offset:3px}
+.xlscores a:hover strong{text-decoration-color:var(--ink)}
+.xlscores em{font-style:normal;font-size:.84rem;color:#6d6a78}
+.xlscores .g{flex:none;font-size:.78rem;color:#6d6a78}
+
+/* article: hear it, play it, see it */
+.xl{margin-top:44px;border-top:1px solid var(--hair-l);padding-top:26px}
+.xlgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px}
+.xlgrid.n1{max-width:380px}
+.xlgrid.n3{grid-template-columns:1fr 1fr}
+.xlgrid.n3 .xlcol:last-child{grid-column:1/-1}
+.xlgrid.n3 .xlvid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;font-size:.95rem}
+.xlgrid.n3 .xlthumb{margin:0}
+.xlcol h3{margin:0 0 10px;font-size:1rem}
+.xlacc{display:flex;align-items:center;gap:12px;padding:7px 0;color:var(--ink);text-decoration:none;font-size:.9rem;line-height:1.3}
+.xlacc img{flex:none;width:84px;height:59px;object-fit:cover}
+.xlacc strong{font-weight:600}
+.xlacc:hover strong{text-decoration:underline}
+.xlvid{display:block;color:var(--ink);text-decoration:none;font-size:.88rem;line-height:1.35}
+.xlvid:hover span:last-child{text-decoration:underline}
+.xlthumb{position:relative;display:block;aspect-ratio:16/9;margin-bottom:8px;background:var(--plum-deep);overflow:hidden}
+.xlthumb img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
+.xlthumb i{position:absolute;inset:0;margin:auto;width:44px;height:44px;border-radius:50%;background:rgba(231,222,243,.94);color:var(--plum);
+  display:flex;align-items:center;justify-content:center;font-style:normal;font-size:.9rem;padding-inline-start:3px}
+
+/* shop as a learning page */
+.learnpath{margin:0 0 44px}
+.learnpath h2{max-width:24ch;margin-bottom:22px}
+.asks{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hair-l);border:1px solid var(--hair-l)}
+.ask{background:#fff;padding:20px 22px;color:var(--ink);text-decoration:none;transition:background .16s}
+.ask:hover{background:#faf8fd;text-decoration:none}
+.ask h3{margin:0 0 6px;font-size:1.05rem;text-decoration:underline;text-decoration-color:rgba(143,132,203,.55);text-underline-offset:4px}
+.ask p{margin:0;font-size:.9rem;color:#4a4854}
+.level{margin-top:56px}
+.level:first-child{margin-top:12px}
+.level[hidden]{display:none}
+.levelhead{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px 48px;align-items:start;margin-bottom:26px}
+.levelhead h2{margin:0 0 8px}
+.levelhead p{margin:0;max-width:60ch}
+.levelhead .readlist{padding-top:8px}
+.prod .cardread{margin:0 0 18px;font-size:.86rem;line-height:1.4}
+.prod .cardread .lab{display:block;margin-bottom:6px;color:#6d6a78}
+.prod .cardread ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.prod .cardread a{color:var(--ink);text-decoration:underline;text-decoration-color:rgba(143,132,203,.55);text-underline-offset:3px}
+.prod .cardread a:hover{text-decoration-color:var(--ink)}
+.prod .cardread .play{display:inline-block;margin-top:9px;font-weight:600}
+.prod .cardread .play::before{content:"\266B";margin-inline-end:7px;color:var(--peri);display:inline-block}
+.prod.found{outline:3px solid var(--peri);outline-offset:3px}
+.reading{margin-top:64px;padding-top:34px;border-top:1px solid var(--hair-l)}
+.reading h2{max-width:26ch;margin-bottom:26px}
+.readgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.readgrid h3{margin:0 0 12px;font-size:1rem}
+
+/* library, home, trio, journal */
+.stories h2{margin-bottom:20px}
+.stories .readlist a,.stories .story summary{color:#fff}
+.stories .readlist a:hover{text-decoration-color:#fff}
+.stories .xlmore a{color:var(--lav)}
+.storygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.story summary{cursor:pointer;font-family:var(--display);font-weight:700;color:var(--ink);padding:0 0 12px}
+.portal .card{display:flex;flex-direction:column;align-items:flex-start}
+.portal .card .readlist{flex:1;margin:6px 0 20px}
+.readpair{display:grid;grid-template-columns:1fr 1fr;gap:46px;margin-top:44px}
+.practice{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px}
+.practice .eyebrow{flex-basis:100%;margin:0 0 4px}
+@media(max-width:1000px){.readgrid,.storygrid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  .asks{grid-template-columns:1fr 1fr}
+  .ask{padding:15px 14px}
+  .ask h3{font-size:.95rem}
+  .ask p{font-size:.84rem}
+  .levelhead,.readpair,.xlgrid.n3{grid-template-columns:1fr}
+  .xlgrid.n3 .xlvid{grid-template-columns:1fr;gap:8px}
+  .level{margin-top:44px}
+  .readgrid{grid-template-columns:1fr;gap:26px}
+  .storygrid{grid-template-columns:1fr;gap:0}
+  .story{border-top:1px solid var(--hair-l);padding:12px 0}
+  .story summary{padding:2px 0}
+  .story .readlist{padding-top:10px}
+  .readlist li{padding-block:2px}
+}
+/* the same blocks on the dark pages (trio, library) */
+body.stage .readlist a,body.stage .xlscores a{color:#fff}
+body.stage .readlist a:hover,body.stage .xlscores a:hover strong{text-decoration-color:#fff}
+body.stage .xlscores li,body.stage .readnext{border-color:var(--hair-d)}
+body.stage .xlscores em,body.stage .xlscores .g{color:var(--mist)}
+body.stage .xlmore a{color:var(--lav)}

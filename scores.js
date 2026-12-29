@@ -24,7 +24,8 @@ var LANGS=['en','ru','zh','ja','ko','ms','ta'];
 function fold(x){return String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
 /* mode = how results are GROUPED; f = facet filters that ALL apply together
    (OR within a facet, AND across facets); letter = composer-initial filter. */
-var state={lang:(window.ACCSG_LANG||'en'),mode:'composer',letter:null,q:'',sort:1,f:{genre:[],grade:[],bass:[],ensemble:[]}};
+/* links in: library.html?s=96,102 (these scores only) &q= &genre= &grade=2,3 &bass= &ensemble= */
+var state={only:null,lang:(window.ACCSG_LANG||'en'),mode:'composer',letter:null,q:'',sort:1,f:{genre:[],grade:[],bass:[],ensemble:[]}};
 
 // pdf.js worker
 if(window.pdfjsLib){try{pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';}catch(e){}}
@@ -147,7 +148,7 @@ root.querySelectorAll('#accsg-seg button').forEach(function(b){
 });
 $('#accsg-sortBtn').onclick=function(){state.sort*=-1;$('#accsg-sortLab').textContent=state.sort===1?T('az'):T('za');render();};
 var qEl=$('#accsg-q');
-qEl.addEventListener('input',function(){state.q=fold(qEl.value.trim());$('#accsg-searchWrap').classList.toggle('has',state.q.length>0);buildFacets();renderPills();render();});
+qEl.addEventListener('input',function(){state.only=null;state.q=fold(qEl.value.trim());$('#accsg-searchWrap').classList.toggle('has',state.q.length>0);buildFacets();renderPills();render();});
 $('#accsg-qx').onclick=function(){qEl.value='';state.q='';$('#accsg-searchWrap').classList.remove('has');buildFacets();renderPills();render();qEl.focus();};
 
 /* ----- faceted filters: Genre + Grade + Bass all apply together ----- */
@@ -160,6 +161,7 @@ function FACETS(){return [
 function facetTitle(k){return k==='genre'?T('tab_genre'):k==='grade'?T('tab_difficulty'):k==='ensemble'?T('tab_ensemble'):T('tab_bass');}
 function matchFacet(s,key){var a=state.f[key];return !a.length||a.indexOf(s[key])>=0;}
 function passExcept(s,exceptKey){
+  if(state.only&&state.only.indexOf(s.id)<0)return false;
   if(state.q&&s._blob.indexOf(state.q)<0)return false;
   if(exceptKey!=='genre'&&!matchFacet(s,'genre'))return false;
   if(exceptKey!=='grade'&&!matchFacet(s,'grade'))return false;
@@ -170,8 +172,8 @@ function passExcept(s,exceptKey){
 }
 function passFilter(s){return passExcept(s,null);}
 function facetCount(key,v){return LIB.scores.filter(function(s){return passExcept(s,key)&&s[key]===v;}).length;}
-function anyFilter(){return state.f.genre.length||state.f.grade.length||state.f.bass.length||state.letter;}
-function clearAll(){state.f={genre:[],grade:[],bass:[],ensemble:[]};state.letter=null;openFacet=null;applyChange();}
+function anyFilter(){return state.only||state.f.ensemble.length||state.f.genre.length||state.f.grade.length||state.f.bass.length||state.letter;}
+function clearAll(){state.f={genre:[],grade:[],bass:[],ensemble:[]};state.letter=null;state.only=null;openFacet=null;applyChange();}
 
 var openFacet=null;
 function buildFacets(){
@@ -229,6 +231,7 @@ function renderPills(){
   state.f.grade.forEach(function(v){var d=el('span','dot '+gradeClass(v));pill(T('tab_difficulty'),gradeLabel(v),d,function(){rm('grade',v);});});
   state.f.bass.forEach(function(v){var ic=el('span');ic.style.cssText='display:inline-flex;width:12px;height:12px';ic.innerHTML=bassIcon(v);pill(T('tab_bass'),bassLabel(v),ic,function(){rm('bass',v);});});
   state.f.ensemble.forEach(function(v){pill(T('tab_ensemble'),ensLabel(v),null,function(){rm('ensemble',v);});});
+  if(state.only)LIB.scores.forEach(function(s){if(state.only.indexOf(s.id)>=0)pill('',titleOf(s),null,function(){state.only=state.only.filter(function(i){return i!==s.id;});if(!state.only.length)state.only=null;applyChange();});});
   if(state.letter){pill(T('tab_composer'),state.letter,null,function(){state.letter=null;renderChips();renderPills();buildFacets();render();});}
 }
 function rm(key,v){var a=state.f[key];var i=a.indexOf(v);if(i>=0)a.splice(i,1);buildFacets();renderPills();renderNote();render();}
@@ -243,6 +246,42 @@ function renderNote(){
 function groupKey(s){return state.mode==='genre'?s.genre:state.mode==='difficulty'?s.grade:state.mode==='bass'?s.bass:state.mode==='ensemble'?s.ensemble:s.composer;}
 function groupOrder(){if(state.mode==='genre')return LIB.genreOrder.slice();if(state.mode==='difficulty')return LIB.gradeOrder.slice();if(state.mode==='bass')return LIB.bassOrder.slice();if(state.mode==='ensemble')return LIB.ensembleOrder.slice();var cs=LIB.composers.slice();if(state.sort===-1)cs.reverse();return cs;}
 function groupTitle(k){return state.mode==='genre'?genreLabel(k):state.mode==='difficulty'?gradeLabel(k):state.mode==='bass'?bassLabel(k):state.mode==='ensemble'?ensLabel(k):k;}
+
+/* ---------- links to the Journal and the shop ----------
+   storiesOf(s) = articles that explain this piece, most specific first. Titles and addresses come
+   from the reading lists on the page (a[data-a="<article>"]), so they are in the page's language. */
+var A={libertango:'libertango-explained',piazzolla:'who-was-astor-piazzolla',nuevo:'what-is-nuevo-tango',quintet:'piazzolla-quintet-instrumentation',tangorhythm:'tango-rhythm-explained-marcato-syncopa',bandoneon:'bandoneon-vs-accordion-in-tango',history:'history-of-tango-buenos-aires',listen:'how-to-listen-to-tango',classical:'accordion-in-classical-music',bayan:'what-is-a-bayan',counterpoint:'counterpoint-for-beginners',form:'musical-form-explained-binary-rondo-sonata',ornaments:'ornaments-explained-trills-mordents-grace-notes',tuning:'accordion-tuning-musette-dry-swing',balkan:'accordion-in-slovenian-and-balkan-music',time:'time-signatures-explained',famous:'famous-accordion-players',easy:'easy-accordion-songs-for-beginners',grades:'accordion-repertoire-by-grade',first:'how-to-play-accordion-first-lesson',read:'how-to-read-sheet-music-from-scratch',improv:'improvisation-basics-for-classical-players',bass:'accordion-bass-system-stradella-explained'};
+function storiesOf(s){
+  var en=s._tr.en||'',t=(en+' '+s.title_ru+' '+s.file).toLowerCase(),c=s.composer,g=s.genre,r=[];
+  var has=function(re){return re.test(t);},by=function(re){return re.test(c);};
+  if(has(/libertango/))r.push('libertango');
+  if(has(/fueye/))r.push('bandoneon');
+  if(by(/^Piazzolla/)||has(/piazzolla|пьяццолл/)){r.push('piazzolla','nuevo','quintet');}
+  else if(g==='tango'||has(/cumparsita/)){r.push('history','listen','tangorhythm');}
+  if(has(/fug[ue]|фуг|chaconne/)||by(/^Bukstehude/))r.push('counterpoint');
+  if(has(/improvis|импровиз/))r.push('improv');
+  if(has(/musette|мюзет/)||(by(/^(Galliano|Marino|Tabandis|Vashe)/)&&g!=='tango'))r.push('tuning');
+  if(by(/^(Galliano|Lips|Art Van)/))r.push('famous');
+  if(has(/bulgar|serb|balkan|romanian|hora /))r.push('balkan');
+  if(by(/^(Skarlatti|Ramo )/))r.push('ornaments');
+  if(has(/sonat|rondo|variations/)&&!/^\s*$/.test(en))r.push('form');
+  if(by(/^(Zolotorev|Semenov|Kusjakov|Na Jun|Zubitsky|Shenderev|Chajkin)/))r.push('bayan','classical');
+  if(g==='classical'&&s.bass==='free')r.push('classical');
+  if(s.grade==='2'||s.grade==='3')r.push('easy');
+  if(g==='waltz'||g==='polka'||g==='march')r.push('time');
+  if(s.bass==='free')r.push('bass');
+  return r.filter(function(k,i){return r.indexOf(k)===i;});
+}
+var ICON_BOOK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6c-2-1.6-4.6-2-8-2v14c3.4 0 6 .4 8 2 2-1.6 4.6-2 8-2V4c-3.4 0-6 .4-8 2zM12 6v14"/></svg>';
+function site(k,fb){var D=window.ACCSG_I18N||{},L=window.ACCSG_CUR||'en';return (D[L]&&D[L][k])||(D.en&&D.en[k])||fb;}
+function storyLink(k){
+  var a=document.querySelector('a[data-a="'+A[k]+'"]'); if(!a) return null;
+  var x=el('a','story-a'); x.href=a.getAttribute('href'); x.innerHTML=ICON_BOOK; var sp=el('span'); sp.textContent=a.textContent; x.appendChild(sp); return x;
+}
+function shopLevel(s){
+  if(s.bass==='free') return null;                       /* our shop models have standard bass */
+  var n=isNum(s.grade)?+s.grade:9; return n<=3?'student':n<=5?'intermediate':'advanced';
+}
 
 /* ---------- cards ---------- */
 var ICON_DL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 11l5 5 5-5M5 21h14"/></svg>';
@@ -301,6 +340,7 @@ function card(s){
   var gt=el('span','tag genre');gt.textContent=genreLabel(s.genre);tags.appendChild(gt);
   var bt=el('span','tag bass');bt.innerHTML=bassIcon(s.bass);var bl=el('span');bl.textContent=bassLabel(s.bass);bt.appendChild(bl);tags.appendChild(bt);
   b.appendChild(tags);
+  var st=storiesOf(s).filter(function(k){return k!=='bass'&&k!=='time';})[0],sa=st&&storyLink(st); if(sa)b.appendChild(sa);
   var f=el('div','cfoot');
   if(s.available){
     var pv=el('button','btn prim');pv.innerHTML=ICON_EYE+'<span>'+T('preview')+'</span>';pv.onclick=function(){openModal(s);};f.appendChild(pv);
@@ -355,6 +395,11 @@ function openModal(s){
   var mg=el('span','mb '+gradeClass(s.grade)); mg.textContent=gradeLabel(s.grade); mm.appendChild(mg);
   var mgn=el('span','mb genre'); mgn.textContent=genreLabel(s.genre); mm.appendChild(mgn);
   var mba=el('span','mb bass'); mba.innerHTML=bassIcon(s.bass); var mbl=el('span'); mbl.textContent=bassLabel(s.bass); mba.appendChild(mbl); mm.appendChild(mba);
+  var old=root.querySelector('.mread'); if(old)old.remove();
+  var links=storiesOf(s).slice(0,3).map(storyLink).filter(Boolean), lv=shopLevel(s), md=el('div','mread');
+  if(links.length){var lb=el('span','lab');lb.textContent=site('lib.story','The story behind it');md.appendChild(lb);links.forEach(function(x){md.appendChild(x);});}
+  if(lv){var sh=el('a','shop-a');sh.href='shop-piano.html?tier='+lv;sh.textContent=site('lib.shop','Accordions for this level')+' \u2192';md.appendChild(sh);}
+  if(md.childNodes.length) mm.parentNode.appendChild(md);
   $('#accsg-mDl').href=s.download; $('#accsg-mOpen').href=s.download;
   $('#accsg-mDl').onclick=function(e){e.preventDefault();downloadScore(s,$('#accsg-mDl'));};
   mView.innerHTML='<div class="mspin"><div class="ldr"></div><span>'+T('loading')+'</span></div>';
@@ -404,6 +449,18 @@ function fullBleed(){
 window.addEventListener('resize',fullBleed);
 
 /* ---------- init ---------- */
+(function(){
+  var p=new URLSearchParams(location.search), list=function(k,ok){return (p.get(k)||'').split(',').filter(function(v){return v&&ok.indexOf(v)>=0;});};
+  var ids=(p.get('s')||'').split(',').map(Number).filter(function(i){return p.get('s')&&LIB.scores.some(function(s){return s.id===i;});});
+  if(ids.length)state.only=ids;
+  state.f.genre=list('genre',LIB.genreOrder);state.f.grade=list('grade',LIB.gradeOrder);state.f.bass=list('bass',LIB.bassOrder);state.f.ensemble=list('ensemble',LIB.ensembleOrder);
+  if(p.get('q')){qEl.value=p.get('q');state.q=fold(p.get('q').trim());$('#accsg-searchWrap').classList.add('has');}
+  if(state.f.grade.length>1&&!state.only){state.mode='difficulty';root.querySelectorAll('#accsg-seg button').forEach(function(x){x.classList.toggle('on',x.dataset.mode==='difficulty');});}
+  if(ids.length||state.q||state.f.genre.length||state.f.grade.length||state.f.bass.length||state.f.ensemble.length)
+    setTimeout(function(){root.scrollIntoView({block:'start'});},80);
+  /* phones: the reading lists start closed, so the scores stay near the top */
+  if(window.innerWidth<760)document.querySelectorAll('.story').forEach(function(d){d.removeAttribute('open');});
+})();
 buildLangMenu(); setLang(window.ACCSG_LANG||'en');
 fullBleed(); setTimeout(fullBleed,250); setTimeout(fullBleed,1200);
 
