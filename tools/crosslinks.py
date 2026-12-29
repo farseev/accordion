@@ -102,7 +102,7 @@ ART = {
  "tangorhythm": ("listen rhythm libertango", "as-34-72-3b btn-62-60-red", [531, 484, 449], "tango", "trio"),
  "listen": ("history tangorhythm gardel", "as-34-72-3b btn-kr-52-60-red", [531, 464, 449], "tango", "trio"),
  "history": ("gardel listen outside", "as-34-72-3b btn-kr-52-60-red", [531, 449, 194], "tango", "trio"),
- "gardel": ("history listen piazzolla", "as-34-72-3b btn-kr-52-60-white", [531, 194, 449], "tango", "trio"),
+ "gardel": ("history listen piazzolla", "as-34-72-3b btn-kr-71-80-2-white", [531, 194, 449], "tango", "trio"),
  "outside": ("history piazzolla famous", "as-34-72-3b btn-kr-76-96-red", [198, 194, 104], "tango", "trio"),
  "bandoneon": ("concertina piazzolla similar", "as-34-72-3b btn-62-60-red", [473, 464, 484], "piazzolla", "trio"),
  # accordion
@@ -112,7 +112,7 @@ ART = {
  "classical": ("bayan counterpoint famous", "hohner-bravo-41-120 btn-kr-75-96-white", [723, 608, 681], "classical", "aleks"),
  "norteno": ("diatonic hohner famous", "btn-62-60-red btn-48-60-blue", [280, 227], "folk", ""),
  "balkan": ("time modes famous", "btn-kr-52-60-red as-34-72-3b", [736, 99], "folk", ""),
- "registers": ("tuning work bass", "as-34-60-3a as-37-80-3a", [630, 310, 86], "waltz", "aleks"),
+ "registers": ("tuning work bass", "as-37-80-3a btn-kr-71-96-3-black", [630, 310, 86], "waltz", "aleks"),
  "grades": ("easy read classical", "as-30-60-2a hohner-bravo-34-80", [96, 102, 383], "all", ""),
  "tuning": ("registers temperament care", "as-34-60-3a cooperfisa-armoniosa-96", [630, 7, 200], "waltz", "aleks"),
  "bc": ("pianobutton bayan diatonic", "btn-62-60-blue btn-kr-52-60-white", [102, 563, 566], "all", "aleks"),
@@ -127,7 +127,7 @@ ART = {
  "first": ("easy bass adult", "as-26-60-2a as-30-60-2a", [96, 95, 27], "easy", ""),
  "similar": ("concertina bandoneon bayan", "as-26-60-2a btn-48-60-blue", [473, 654], "all", "aleks"),
  "adult": ("frompiano first choose", "as-30-60-2a as-34-60-2a", [102, 122, 352], "easy", ""),
- "pianobutton": ("bc frompiano size", "as-34-60-2a btn-62-60-blue", [102, 327, 563], "all", "aleks"),
+ "pianobutton": ("bc frompiano size", "as-37-80-3a btn-kr-71-80-2-black", [102, 327, 563], "all", "aleks"),
  "bayan": ("bc classical bass", "btn-kr-75-96-white btn-kr-76-96-red", [723, 206, 319], "classical", "aleks"),
  # buying
  "mistakes": ("choose cost size", "as-30-60-2a btn-62-60-blue", [], "", ""),
@@ -275,7 +275,7 @@ def shop_button():
     return ('<div class="shoplevels" data-kind="button">'
       + level("student", "First button accordions", "Both play the same notes, but the rows are mirrored, so fingering learned on one does not carry over to the other. We teach B system. If you already play C system, stay with it.", "bc pianobutton first")
       + level("intermediate", "More registers, more reach", "Register switches change the tone colour, and a bigger left hand opens up more keys.", "registers bass tuning")
-      + level("advanced", "For serious repertoire", "Five rows, 72 to 76 treble buttons and 96 basses give the range that larger pieces need.", "bayan classical hohner")
+      + level("advanced", "For serious repertoire", "Five rows, 71 to 76 treble buttons and 96 basses give the range that larger pieces need.", "bayan classical hohner")
       + level("italian", "Why Italian is our top class", "Italian makers set the standard for build quality, and Cooperfisa is the one we recommend for a long-term instrument. It needs more care in Singapore's humidity: keep it in a dry box, or on a shelf with silica gel.", "care cost tuning")
       + "</div>")
 def group(h, keys, extra=""): return "<div><h3>%s</h3>%s%s</div>" % (h, readlist(keys), extra)

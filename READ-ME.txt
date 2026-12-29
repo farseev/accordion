@@ -11,7 +11,7 @@ DEPLOY
   The WhatsApp number (+65 9122 7009) is already live in script.js. Nothing else to configure.
 
 THE SHOP
-  25 models — 12 piano, 2 orchestra (shop-piano.html) and 11 button
+  29 models — 12 piano, 2 orchestra (shop-piano.html) and 15 button
   (shop-button.html) — S$1,889–S$9,650, filterable by grade. Each card has one
   button: a WhatsApp enquiry to +65 9122 7009 with the model, option and price
   written in. There is no online checkout. Prices and lead times are in the
@@ -32,7 +32,7 @@ FILES (57 html, all in the root)
   scores.css scores.js scores-data.js
                            the Score Library — 743 scores, 229 composers
   images/                  photography, icons and social cards
-  images/products/         the 25 accordion photographs
+  images/products/         the 29 accordion photographs
   accordion_pdfs/          ← PUT THE SCORE PDFs HERE
   sitemap.xml  robots.txt  llms.txt  llms-full.txt  site.webmanifest
   .htaccess  _redirects  vercel.json    host config (see below)
@@ -48,7 +48,7 @@ SEO / SEM / GEO — ALREADY IN PLACE
              180, icon-192, icon-512, site.webmanifest (installable, themed).
   Schema   : Organization/MusicGroup/MusicSchool/LocalBusiness with @id, sameAs,
              makesOffer and priceRange; WebSite with SearchAction; ItemList of
-             all 25 accordions as Products with SGD offers; DataCatalog for the
+             all 29 accordions as Products with SGD offers; DataCatalog for the
              score library; Article + FAQPage + BreadcrumbList on all 50
              articles; Blog on the journal index.
   Crawling : sitemap.xml — 57 URLs, each with 7 hreflang alternates, x-default,
@@ -72,5 +72,5 @@ EDITING
                   <div class="lx" data-l="ru"> … </div> block.
   Menus/labels  : the window.ACCSG_I18N block near the top of each file.
   Colours/layout: style.css     Library skin: scores.css (bottom section)
-  Shop          : top of script.js — the 25 accordions, prices, lead times
+  Shop          : top of script.js — the 29 accordions, prices, lead times
                   and the WhatsApp number, all in one config block.
