@@ -24,10 +24,10 @@ background; everything else uses the light lavender one.
   btn-62-60-red.jpg            Accordions Singapore 62 / 60 · three registers
   btn-70-96-120-3.jpg          Accordions Singapore 70 / 96–120 / 3
   hohner-nova-iii-96.jpg       Hohner Nova III 96
-  btn-kr-52-60-white.jpg       Accomate 52 / 60 · white
-  btn-kr-52-60-red.jpg         Accomate 52 / 60 · red
-  btn-kr-75-96-white.jpg       Accomate 75 / 96 · white
-  btn-kr-76-96-red.jpg         Accomate 76 / 96 · red
+  btn-kr-52-60-white.jpg       Accomate 52 / 60 / 2 · white
+  btn-kr-52-60-red.jpg         Accomate 52 / 60 / 2 · red
+  btn-kr-75-96-white.jpg       Accomate 75 / 96 / 2 · white
+  btn-kr-76-96-red.jpg         Accomate 76 / 96 / 2 · red
   cooperfisa-armoniosa-96.jpg  Cooperfisa Armoniosa 96
   cooperfisa-italia-3.jpg      Cooperfisa 67 / 3 · five registers
 

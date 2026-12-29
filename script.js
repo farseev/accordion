@@ -16,8 +16,7 @@ const SITE = {
      tier      filter group(s), space separated; the first one is the badge unless `badge` is set
      lead      weeks until it is with the customer = supplier estimate + 1 week shipping
                1 = ready to ship, 0 = ask us for the date
-     options   what the toggles choose: "bass" (default), "voice", "system" or "reeds"
-     systems   optional second row of toggles for B or C system; does not change the price     */
+     options   what the toggles choose: "bass" (default), "voice" or "system"            */
 const CATALOGUE = [
   { id:"as-26-48-60-2b", lead:5, img:"as-26-48-60-2b.jpg", brand:"Accordions Singapore", name:"26 / 48–60 / 2 / B", tier:"student",
     origin:"China", keys:"26 treble keys", bass:"48 or 60 bass buttons", reeds:"2 treble reeds · 3 registers",
@@ -124,25 +123,25 @@ const CATALOGUE = [
     blurb:"Hohner's compact 96-bass chromatic: three reeds and five registers at 7.6 kg. In black or white.",
     variants:[{label:"B griff", price:5000},{label:"C griff", price:5000}] },
 
-  { id:"btn-kr-52-60-white", kind:"button", options:"reeds", systems:["B griff","C griff"], lead:1, img:"btn-kr-52-60-white.jpg", brand:"Accomate", name:"52 / 60 · white", tier:"intermediate",
+  { id:"btn-kr-52-60-white", kind:"button", options:"system", lead:1, img:"btn-kr-52-60-white.jpg", brand:"Accomate", name:"52 / 60 / 2 · white", tier:"intermediate",
     origin:"Korea", keys:"52 treble buttons · 4 rows", bass:"60 bass buttons", reeds:"2 treble reeds · 3 registers",
-    blurb:"Korean-built, in white pearl with a cut-out fan grille and matching bellows. Four rows and 60 basses keep the body compact. Pictured with two treble reeds; also available with three.",
-    variants:[{label:"2 reeds", price:5000},{label:"3 reeds", price:5500}] },
+    blurb:"Korean-built, in white pearl with a cut-out fan grille and matching bellows. Two treble reeds, four rows and 60 basses keep the body compact.",
+    variants:[{label:"B griff", price:5000},{label:"C griff", price:5000}] },
 
-  { id:"btn-kr-52-60-red", kind:"button", options:"reeds", systems:["B griff","C griff"], lead:1, img:"btn-kr-52-60-red.jpg", brand:"Accomate", name:"52 / 60 · red", tier:"intermediate",
+  { id:"btn-kr-52-60-red", kind:"button", options:"system", lead:1, img:"btn-kr-52-60-red.jpg", brand:"Accomate", name:"52 / 60 / 2 · red", tier:"intermediate",
     origin:"Korea", keys:"52 treble buttons · 4 rows", bass:"60 bass buttons", reeds:"2 treble reeds · 3 registers",
-    blurb:"The same Korean-built four-row in red pearl, with red bellows. Pictured with two treble reeds; also available with three.",
-    variants:[{label:"2 reeds", price:5000},{label:"3 reeds", price:5500}] },
+    blurb:"The same Korean-built, two-reed four-row in red pearl, with red bellows.",
+    variants:[{label:"B griff", price:5000},{label:"C griff", price:5000}] },
 
-  { id:"btn-kr-75-96-white", kind:"button", options:"reeds", systems:["B griff","C griff"], lead:1, img:"btn-kr-75-96-white.jpg", brand:"Accomate", name:"75 / 96 · white", tier:"advanced",
+  { id:"btn-kr-75-96-white", kind:"button", options:"system", lead:1, img:"btn-kr-75-96-white.jpg", brand:"Accomate", name:"75 / 96 / 2 · white", tier:"advanced",
     origin:"Korea", keys:"75 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"2 treble reeds · 3 registers · 2 bass registers",
-    blurb:"Korean-built, with five rows, 96 basses and two bass registers. White pearl with chrome bars across the grille. Pictured with two treble reeds; also available with three.",
-    variants:[{label:"2 reeds", price:5000},{label:"3 reeds", price:5500}] },
+    blurb:"Korean-built, with two treble reeds, five rows, 96 basses and two bass registers. White pearl with chrome bars across the grille.",
+    variants:[{label:"B griff", price:5500},{label:"C griff", price:5500}] },
 
-  { id:"btn-kr-76-96-red", kind:"button", options:"reeds", systems:["B griff","C griff"], lead:1, img:"btn-kr-76-96-red.jpg", brand:"Accomate", name:"76 / 96 · red", tier:"advanced",
+  { id:"btn-kr-76-96-red", kind:"button", options:"system", lead:1, img:"btn-kr-76-96-red.jpg", brand:"Accomate", name:"76 / 96 / 2 · red", tier:"advanced",
     origin:"Korea", keys:"76 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"2 treble reeds · 3 registers · 2 bass registers",
-    blurb:"Korean-built, with five rows, 96 basses and two bass registers. Red pearl with a sunburst grille. Pictured with two treble reeds; also available with three.",
-    variants:[{label:"2 reeds", price:5000},{label:"3 reeds", price:5500}] },
+    blurb:"Korean-built, with two treble reeds, five rows, 96 basses and two bass registers. Red pearl with a sunburst grille.",
+    variants:[{label:"B griff", price:5500},{label:"C griff", price:5500}] },
 
   { id:"cooperfisa-armoniosa-96", kind:"button", options:"system", lead:0, img:"cooperfisa-armoniosa-96.jpg", brand:"Cooperfisa", name:"Armoniosa 96", tier:"italian advanced",
     origin:"Italy", keys:"77 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"2 treble reeds · light tremolo",
@@ -180,8 +179,7 @@ const hydrateWhatsApp = window.ACCSG_hydrateWhatsApp;
 const TIER = { student:["shop.student","Student"], intermediate:["shop.inter","Intermediate"], advanced:["shop.adv","Advanced & professional"],
                orchestra:["shop.orch","Orchestra"], italian:["shop.italy","Italian · top class"] };
 const MADE = { China:["shop.made.cn","made in China"], Korea:["shop.made.kr","made in Korea"], Italy:["shop.made.it","made in Italy"] };
-const PICK = { bass:["shop.bass","Choose your bass side"], voice:["shop.voice","Choose your voice"], system:["shop.system","Choose B or C system"],
-               reeds:["shop.reedset","Choose 2 or 3 reeds"] };
+const PICK = { bass:["shop.bass","Choose your bass side"], voice:["shop.voice","Choose your voice"], system:["shop.system","Choose B or C system"] };
 const leadText = (n) => n===1 ? T("shop.ready","Ready to ship · about 1 week")
   : n ? T("shop.lead","To order · about {n} weeks").replace("{n}", n)
       : T("shop.leadask","To order · ask us for the delivery date");
@@ -209,8 +207,6 @@ function cardHTML(p){
         ${button ? spec("shop.sys","System","B griff / C griff") : ""}
       </ul>
       ${p.variants.length > 1 ? `<div class="optlabel">${T(...PICK[p.options||"bass"])}</div><div class="opts">${opts}</div>` : ""}
-      ${p.systems ? `<div class="optlabel" data-k="${PICK.system[0]}" data-fb="${PICK.system[1]}">${T(...PICK.system)}</div><div class="opts">${
-        p.systems.map((v,i)=>`<button class="opt sys${i===0?" on":""}" type="button">${v}</button>`).join("")}</div>` : ""}
       <div class="lead${p.lead===1?" now":""}">${leadText(p.lead)}</div>
       <div class="priceline"><span class="price">$<span class="pval">${sgd(p.variants[0].price)}</span></span><span class="cur">SGD</span></div>
       <a class="btn enquire" href="#"></a>
@@ -220,11 +216,10 @@ function cardHTML(p){
 }
 
 function syncCard(card, p){
-  const i = +(card.querySelector(".opt.on:not(.sys)")?.dataset.i ?? 0);
-  const sys = card.querySelector(".opt.sys.on")?.textContent;
+  const i = +(card.querySelector(".opt.on")?.dataset.i ?? 0);
   const v = p.variants[i];
   card.querySelector(".pval").textContent = sgd(v.price);
-  const label = `${p.brand} ${p.name}${p.variants.length > 1 ? ` (${v.label}${sys ? `, ${sys}` : ""})` : ""}`;
+  const label = `${p.brand} ${p.name}${p.variants.length > 1 ? ` (${v.label})` : ""}`;
 
   /* the only action: a WhatsApp enquiry, pre-filled with the exact model and price */
   const a = card.querySelector(".enquire");
@@ -242,7 +237,7 @@ function buildShop(host){
   list.forEach(p=>{
     const card = host.querySelector(`[data-id="${p.id}"]`);
     card.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>{
-      b.parentNode.querySelectorAll(".opt").forEach(x=>x.classList.remove("on"));
+      card.querySelectorAll(".opt").forEach(x=>x.classList.remove("on"));
       b.classList.add("on"); syncCard(card,p);
     }));
     syncCard(card,p);
@@ -501,10 +496,10 @@ document.addEventListener("DOMContentLoaded",()=>{
   function prodInfo(a){
     var card = a.closest('.prod'); if(!card) return null;
     var id = card.getAttribute('data-id'); var p = (typeof CATALOGUE!=='undefined') ? CATALOGUE.filter(function(x){return x.id===id;})[0] : null;
-    var on = card.querySelector('.opt.on:not(.sys)'), sy = card.querySelector('.opt.sys.on'); var i = on ? +on.getAttribute('data-i') : 0;
+    var on = card.querySelector('.opt.on'); var i = on ? +on.getAttribute('data-i') : 0;
     var v = p && p.variants[i];
-    return { item_id: id, item_name: p ? (p.brand+' '+p.name+(p.variants.length>1?' ('+v.label+(sy?', '+sy.textContent:'')+')':'')) : (card.querySelector('h3')||{}).textContent,
-             item_brand: p && p.brand, item_variant: v && v.label+(sy?', '+sy.textContent:''), price: v && v.price, item_category: card.getAttribute('data-tier') };
+    return { item_id: id, item_name: p ? (p.brand+' '+p.name+(p.variants.length>1?' ('+v.label+')':'')) : (card.querySelector('h3')||{}).textContent,
+             item_brand: p && p.brand, item_variant: v && v.label, price: v && v.price, item_category: card.getAttribute('data-tier') };
   }
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('a'); if(!a) return;
