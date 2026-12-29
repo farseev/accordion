@@ -145,19 +145,19 @@ const CATALOGUE = [
     read:["button-accordion-notes-c-system-b-system", "hohner-accordions-explained"], play:"grade=6,7,8&bass=standard",
     variants:[{label:"B griff", price:5000},{label:"C griff", price:5000}] },
 
-  { id:"btn-kr-71-80-2-black-plain", kind:"button", options:"system", lead:1, img:"btn-kr-71-80-2-black-plain.jpg", brand:"Accomate", name:"71 / 80 / 2 · black, no registers", tier:"intermediate",
+  { id:"btn-kr-71-80-2-black-plain", kind:"button", options:"system", lead:4, img:"btn-kr-71-80-2-black-plain.jpg", brand:"Accomate", name:"71 / 80 / 2 · black, no registers", tier:"intermediate",
     origin:"Korea", keys:"71 treble buttons · 5 rows", bass:"80 bass buttons", reeds:"2 treble reeds · no treble registers · 3 bass registers",
     blurb:"Korean-built in gloss black, with two treble reeds, five rows and 80 basses. There are no register switches on the treble side: one sound, less to think about, and the lowest price of our Accomates.",
     read:["button-accordion-notes-c-system-b-system", "accordion-size-and-weight-guide"], play:"grade=4,5&bass=standard",
     variants:[{label:"B griff", price:3800},{label:"C griff", price:3800, img:"btn-kr-71-80-2-black-plain-c.jpg"}] },
 
-  { id:"btn-kr-71-80-2-black", kind:"button", options:"system", lead:1, img:"btn-kr-71-80-2-black.jpg", brand:"Accomate", name:"71 / 80 / 2 · black", tier:"intermediate",
+  { id:"btn-kr-71-80-2-black", kind:"button", options:"system", lead:4, img:"btn-kr-71-80-2-black.jpg", brand:"Accomate", name:"71 / 80 / 2 · black", tier:"intermediate",
     origin:"Korea", keys:"71 treble buttons · 5 rows", bass:"80 bass buttons", reeds:"2 treble reeds · 3 registers · 3 bass registers",
     blurb:"Korean-built in gloss black with a cut-out grille. Two treble reeds with three registers, five rows and 80 basses.",
     read:["button-accordion-notes-c-system-b-system", "accordion-registers-explained"], play:"grade=4,5&bass=standard",
     variants:[{label:"B griff", price:4000},{label:"C griff", price:4000, img:"btn-kr-71-80-2-black-c.jpg"}] },
 
-  { id:"btn-kr-71-80-2-white", kind:"button", options:"system", lead:1, img:"btn-kr-71-80-2-white.jpg", brand:"Accomate", name:"71 / 80 / 2 · white", tier:"intermediate",
+  { id:"btn-kr-71-80-2-white", kind:"button", options:"system", lead:4, img:"btn-kr-71-80-2-white.jpg", brand:"Accomate", name:"71 / 80 / 2 · white", tier:"intermediate",
     origin:"Korea", keys:"71 treble buttons · 5 rows", bass:"80 bass buttons", reeds:"2 treble reeds · 3 registers · 3 bass registers",
     blurb:"The same Korean-built, two-reed 80-bass in white pearl, with white bellows and a cut-out grille over black.",
     read:["button-accordion-notes-c-system-b-system", "accordion-tuning-musette-dry-swing"], play:"grade=4,5&bass=standard",
@@ -187,7 +187,7 @@ const CATALOGUE = [
     read:["button-accordion-notes-c-system-b-system", "accordion-in-classical-music"], play:"grade=6,7,8&bass=standard",
     variants:[{label:"B griff", price:5500},{label:"C griff", price:5500, img:"btn-kr-76-96-red-c.jpg"}] },
 
-  { id:"btn-kr-71-96-3-black", kind:"button", options:"system", lead:1, img:"btn-kr-71-96-3-black.jpg", brand:"Accomate", name:"71 / 96 / 3 · black", tier:"advanced",
+  { id:"btn-kr-71-96-3-black", kind:"button", options:"system", lead:4, img:"btn-kr-71-96-3-black.jpg", brand:"Accomate", name:"71 / 96 / 3 · black", tier:"advanced",
     origin:"Korea", keys:"71 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"3 treble reeds · 7 registers · 5 bass registers",
     blurb:"Korean-built in gloss black, with three treble reeds and seven registers, the widest choice of sounds of our Accomates. Five rows, 96 basses and five bass registers.",
     read:["button-accordion-notes-c-system-b-system", "accordion-registers-explained"], play:"grade=6,7,8&bass=standard",
