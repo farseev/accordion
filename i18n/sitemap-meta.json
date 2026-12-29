@@ -1,6 +1,6 @@
 {
  "index.html": {
-  "lastmod": "2026-09-30",
+  "lastmod": "2026-12-29",
   "changefreq": "weekly",
   "priority": "1.0",
   "image": "https://accordion.sg/images/og-home.jpg",
@@ -35,7 +35,7 @@
   "image_title": "Accordion Score Library — 740+ Free Scores | accordion.sg"
  },
  "shop-piano.html": {
-  "lastmod": "2026-09-30",
+  "lastmod": "2026-12-29",
   "changefreq": "weekly",
   "priority": "0.8",
   "image": "https://accordion.sg/images/og-shop.jpg",
@@ -224,7 +224,7 @@
   "image_title": "How to choose a double bass"
  },
  "how-to-choose-an-accordion.html": {
-  "lastmod": "2026-09-19",
+  "lastmod": "2026-12-29",
   "changefreq": "monthly",
   "priority": "0.6",
   "image": "https://accordion.sg/images/og-shop.jpg",
@@ -406,7 +406,7 @@
   "image_title": "Free accordion sheet music: where to find it and how to read it"
  },
  "hohner-accordions-explained.html": {
-  "lastmod": "2026-12-13",
+  "lastmod": "2026-12-29",
   "changefreq": "monthly",
   "priority": "0.6",
   "image": "https://accordion.sg/images/og-shop.jpg",
@@ -420,14 +420,14 @@
   "image_title": "Roland digital accordions: FR-1x vs FR-4x vs FR-8x"
  },
  "how-much-does-an-accordion-cost.html": {
-  "lastmod": "2026-12-13",
+  "lastmod": "2026-12-29",
   "changefreq": "monthly",
   "priority": "0.6",
   "image": "https://accordion.sg/images/og-shop.jpg",
   "image_title": "How much does an accordion cost?"
  },
  "accordion-size-and-weight-guide.html": {
-  "lastmod": "2026-12-13",
+  "lastmod": "2026-12-29",
   "changefreq": "monthly",
   "priority": "0.6",
   "image": "https://accordion.sg/images/og-shop.jpg",
@@ -537,5 +537,12 @@
   "priority": "0.6",
   "image": "https://accordion.sg/images/og-home.jpg",
   "image_title": "Which instruments are similar to the accordion?"
+ },
+ "shop-button.html": {
+  "lastmod": "2026-12-29",
+  "changefreq": "weekly",
+  "priority": "0.8",
+  "image": "https://accordion.sg/images/og-shop-button.jpg",
+  "image_title": "Button Accordions in Singapore, B and C System | accordion.sg"
  }
 }

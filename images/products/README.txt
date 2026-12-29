@@ -1,24 +1,30 @@
-The 14 accordion photographs, named to match the `img:` field of each entry
-in the CATALOGUE block at the top of script.js:
+Product photographs, named to match the `img:` field of each entry in the
+CATALOGUE block at the top of script.js (prices live there, not here).
 
-  PIANO ACCORDIONS
-  as-26-48-60-2b.jpg        Accordions Singapore 26/48–60/2/B   S$1,556
-  as-26-60-2a.jpg           Accordions Singapore 26/60/2/A      S$1,617
-  hohner-bravo-26.jpg       Hohner Bravo 26 (48/60 bass)        S$2,244
-  as-34-60-2a.jpg           Accordions Singapore 34/60/2/A      S$2,489
-  as-30-60-2a.jpg           Accordions Singapore 30/60/2/A (KR) S$2,625
-  as-34-60-3a.jpg           Accordions Singapore 34/60/3/A      S$2,249
-  as-34-72-3b.jpg           Accordions Singapore 34/72/3/B      S$2,249
-  hohner-bravo-34-72.jpg    Hohner Bravo 34/72/3                S$2,822
-  as-37-80-3a.jpg           Accordions Singapore 37/80/3/A (KR) S$3,655
-  hohner-mycolor-34-72.jpg  Hohner MyColor 34/72/3              S$3,941
-  hohner-bravo-34-80.jpg    Hohner Bravo 34/80–96/3             S$4,157
-  hohner-bravo-41-120.jpg   Hohner Bravo 41/120/3               S$4,677
+Each is 1200x840: the instrument cut out of its original photo, unretouched, on
+the accordion.sg studio background. Italian instruments use the dark stage
+background; everything else uses the light lavender one.
 
-  ORCHESTRA ACCORDIONS (treble only, no bass keyboard)
-  accomate-orchestra.jpg    Accomate Orchestra                  S$2,489
-  tombo-orchestra.jpg       TOMBO Orchestra                     S$3,174
+  as-26-48-60-2b.jpg           Accordions Singapore 26 / 48–60 / 2 / B
+  as-26-60-2a.jpg              Accordions Singapore 26 / 60 / 2 / A
+  hohner-bravo-26.jpg          Hohner Bravo 26
+  as-34-60-2a.jpg              Accordions Singapore 34 / 60 / 2 / A
+  as-30-60-2a.jpg              Accordions Singapore 30 / 60 / 2 / A
+  as-34-60-3a.jpg              Accordions Singapore 34 / 60 / 3 / A
+  as-34-72-3b.jpg              Accordions Singapore 34 / 72 / 3 / B
+  hohner-bravo-34-72.jpg       Hohner Bravo 34 / 72
+  as-37-80-3a.jpg              Accordions Singapore 37 / 80 / 3 / A
+  hohner-mycolor-34-72.jpg     Hohner MyColor 34 / 72
+  hohner-bravo-34-80.jpg       Hohner Bravo 37 / 80–96
+  hohner-bravo-41-120.jpg      Hohner Bravo 41 / 120
+  accomate-orchestra.jpg       Accormate Orchestra
+  tombo-orchestra.jpg          TOMBO Orchestra
+  btn-62-60-blue.jpg           Accordions Singapore 62 / 60 · five-row
+  btn-48-60-blue.jpg           Accordions Singapore 48 / 60 · four-row
+  btn-62-60-red.jpg            Accordions Singapore 62 / 60 · three registers
+  btn-70-96-120-3.jpg          Accordions Singapore 70 / 96–120 / 3
+  hohner-nova-iii-96.jpg       Hohner Nova III 96
+  cooperfisa-armoniosa-96.jpg  Cooperfisa Armoniosa 96
+  cooperfisa-italia-3.jpg      Cooperfisa 67 / 3 · five registers
 
-To replace one, drop in a file of the same name — the instrument on a white
-background, about 900px wide, under 100KB. A missing file falls back to an
-accordion glyph rather than breaking the card.
+To replace one, drop in a file of the same name and size.

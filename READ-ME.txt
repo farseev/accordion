@@ -8,26 +8,14 @@ DEPLOY
   One thing to do after uploading:
     • put the score PDFs in  accordion_pdfs/   (see the README in there)
 
-  The WhatsApp number (+65 9122 7009) and all 14 Stripe payment links are
-  already live in script.js. Nothing else to configure.
+  The WhatsApp number (+65 9122 7009) is already live in script.js. Nothing else to configure.
 
 THE SHOP
-  14 accordions — 12 piano, 2 orchestra — with the real photographs, specs
-  and prices (S$1,556–S$4,677), filterable by Student / Intermediate /
-  Advanced / Orchestra.
-
-  Each card has two buttons:
-    ORDER NOW   opens that model's live Stripe checkout. The links sit on the
-                SOMIN PTE LTD account, in SGD, collecting a Singapore delivery
-                address and a phone number. Where a model has a bass-side or
-                reed-range choice, the buyer picks it on the Stripe page —
-                that is the "specified at check-in" step from the old site.
-    ASK FIRST   opens WhatsApp to +65 9122 7009 with the model, variant and
-                price already written into the message.
-
-  To change a price, change it in BOTH places: script.js (what the site shows)
-  and the Stripe dashboard (what is actually charged). The links live in the
-  STRIPE_LINKS block at the top of script.js.
+  21 models — 12 piano, 2 orchestra (shop-piano.html) and 7 button
+  (shop-button.html) — S$1,889–S$9,650, filterable by grade. Each card has one
+  button: a WhatsApp enquiry to +65 9122 7009 with the model, option and price
+  written in. There is no online checkout. Prices and lead times are in the
+  CATALOGUE block of script.js.
 
 LANGUAGES
   Every page contains ALL SEVEN languages in the one HTML file —
@@ -44,7 +32,7 @@ FILES (57 html, all in the root)
   scores.css scores.js scores-data.js
                            the Score Library — 743 scores, 229 composers
   images/                  photography, icons and social cards
-  images/products/         the 14 accordion photographs
+  images/products/         the 21 accordion photographs
   accordion_pdfs/          ← PUT THE SCORE PDFs HERE
   sitemap.xml  robots.txt  llms.txt  llms-full.txt  site.webmanifest
   .htaccess  _redirects  vercel.json    host config (see below)
@@ -60,7 +48,7 @@ SEO / SEM / GEO — ALREADY IN PLACE
              180, icon-192, icon-512, site.webmanifest (installable, themed).
   Schema   : Organization/MusicGroup/MusicSchool/LocalBusiness with @id, sameAs,
              makesOffer and priceRange; WebSite with SearchAction; ItemList of
-             all 14 accordions as Products with SGD offers; DataCatalog for the
+             all 21 accordions as Products with SGD offers; DataCatalog for the
              score library; Article + FAQPage + BreadcrumbList on all 50
              articles; Blog on the journal index.
   Crawling : sitemap.xml — 57 URLs, each with 7 hreflang alternates, x-default,
@@ -78,13 +66,11 @@ AFTER YOU GO LIVE
   2. Check the social cards in the Facebook Sharing Debugger and the
      Twitter/X card validator.
   3. Run the Rich Results Test on shop-piano.html and one article.
-  4. Place one small live Stripe order yourself and refund it, to confirm the
-     checkout, the delivery address step and the confirmation message.
 
 EDITING
   Page text     : open the .html file. Each language sits in its own
                   <div class="lx" data-l="ru"> … </div> block.
   Menus/labels  : the window.ACCSG_I18N block near the top of each file.
   Colours/layout: style.css     Library skin: scores.css (bottom section)
-  Shop          : top of script.js — the 14 accordions, prices, Stripe links
+  Shop          : top of script.js — the 21 accordions, prices, lead times
                   and the WhatsApp number, all in one config block.

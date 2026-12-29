@@ -132,8 +132,6 @@ body.stage .card:hover{background:var(--card-dark-h);border-color:var(--hair-d)}
 .price{font-family:var(--display);font-weight:800;font-size:1.85rem;color:var(--ink);line-height:1}
 .cur{font-size:.8rem;font-weight:600;color:var(--slate);letter-spacing:.08em}
 .note{font-size:.76rem;color:var(--warmgrey);margin-top:10px;text-align:center}
-.buyrow{display:flex;gap:10px}
-.buyrow .btn{flex:1;padding:14px 12px}
 
 /* ---- library mock ---- */
 .lib .card{position:relative;padding:0;overflow:hidden}
@@ -423,12 +421,37 @@ body.stage .h-trio::before,body.tango .h-trio::before{
 .arthead .lx>h1{margin-bottom:.4em}
 .artdate{display:none}
 
-/* shop actions: Order (primary, Stripe) + Ask first (WhatsApp) */
-.buyrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.buyrow .btn{width:100%;padding:14px 10px}
-.buyrow .buy.wa{background:#25806b;border-color:#25806b;color:#fff}
-.buyrow .buy.wa:hover{background:#1f6b59;border-color:#1f6b59}
-@media(max-width:640px){.buyrow{grid-template-columns:1fr}}
+/* shop card: full-bleed studio photo, availability line, one WhatsApp enquiry button */
+.prod .top{padding:0 0 20px;min-height:0;background:var(--soft)}
+.prod .shot{width:100%;height:auto;aspect-ratio:10/7;object-fit:cover;margin:0;mix-blend-mode:normal}
+.prod .top{overflow:hidden}
+.prod .top .tier{position:static;align-self:flex-start;margin:16px 24px 0}
+.prod .brand,.prod .top h3{padding:0 24px}
+.prod .brand{margin-top:12px}
+.prod .top.noshot{padding-top:26px}
+.prod .top.noshot .glyph{padding:0 24px}
+.prod .blurb{font-size:.92rem;color:#4a4854}
+.prod .lead{display:flex;align-items:center;gap:8px;margin:auto 0 14px;font-size:.84rem;font-weight:600;line-height:1.35;color:var(--slate);max-width:none}
+.prod .lead::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--peri)}
+.prod .lead.now{color:#1f6b59}
+.prod .lead.now::before{background:#25806b}
+.prod .priceline{margin:0 0 16px}
+.prod .enquire{width:100%;padding:14px 12px;background:#25806b;border-color:#25806b;color:#fff;text-align:center;justify-content:center}
+.prod .enquire:hover{background:#1f6b59;border-color:#1f6b59;color:#fff}
+/* Italian instruments: the dark stage surface marks the top class */
+.prod.top-class{border-color:var(--plum)}
+.prod.top-class .top{background:var(--plum);border-color:var(--plum)}
+.prod.top-class .top h3{color:#fff}
+.prod.top-class .brand{color:var(--lav)}
+.prod.top-class .tier{background:var(--peri);color:#fff}
+/* piano / button switch above the filters */
+.shopkind{display:flex;flex-wrap:wrap;gap:0 28px;margin:0 0 26px;border-bottom:1px solid var(--hair-l)}
+.shopkind a{font-family:var(--display);font-weight:700;font-size:1.1rem;color:var(--slate);text-decoration:none;padding:0 0 12px;margin-bottom:-1px;border-bottom:3px solid transparent}
+.shopkind a:hover{color:var(--ink)}
+.shopkind a.on{color:var(--ink);border-bottom-color:var(--peri)}
+.shopnotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:44px}
+.shopnotes h3{margin-top:0}
+.shopnotes p:last-child{margin-bottom:0}
 
 /* lessons: one card per teacher, each with its own WhatsApp CTA */
 .lessongrid{gap:22px}
@@ -505,3 +528,5 @@ body.stage .nav.navfold .navlinks a{border-color:var(--hair-d-soft)}
 .nav.navfold .navlinks a.navcta{border:1.5px solid var(--peri);margin-top:14px;justify-content:center;font-size:.82rem}
 .nav.navfold .langsel{margin-top:12px}
 .nav.navfold .langsel select{width:100%;max-width:none;padding:12px 10px;font-size:.95rem}
+/* the off-screen skip link must hang off the reading start, or Arabic pages scroll sideways */
+[dir=rtl] .skip:not(:focus){left:auto;right:-9999px}

@@ -8,8 +8,8 @@ works too.
 
 What is here
 ------------
-  *.html                57 English pages + 404.html + thank-you.html, in the root
-  <lang>/*.html         the same 57 pages per language (generated, see Languages)
+  *.html                78 English pages + 404.html + thank-you.html, in the root
+  <lang>/*.html         the same 78 pages per language (generated, see Languages)
   i18n/  tools/         translation memory; i18n.py (build) and check_site.py
   images/               photos, favicons, social cards, images/products/
   style.css script.js   site styles and behaviour
@@ -53,7 +53,7 @@ Languages
 English pages live in the root and are the source. Every other language is a
 real static page with the same file name in its own folder:
 
-  /es/ /fr/ /de/ /it/ /pt/ /ru/ /zh-hans/ /ja/ /ko/ /ms/ /ta/        live (all 57 pages)
+  /es/ /fr/ /de/ /it/ /pt/ /ru/ /zh-hans/ /ja/ /ko/ /ms/ /ta/        live (all 78 pages)
   /zh-hant/ /th/ /vi/ /id/ /hi/ /fil/ /ar/                           appear as soon as
                                                                     they are translated
 
@@ -91,10 +91,12 @@ The one file to edit
 script.js, top of file:
   SITE.whatsapp   the number every enquiry button uses (+65 9122 7009)
   SITE.email      the contact address
-  STRIPE_LINKS    one live Stripe payment link per accordion model
-  CATALOGUE       the 14 instruments: photo, name, tier, specs, prices
-Change a price in CATALOGUE and the card updates; change a Stripe link and the
-ORDER button follows it. ASK FIRST always opens WhatsApp.
+  CATALOGUE       the 21 instruments: photo, name, tier, specs, prices, lead time
+Piano models show on shop-piano.html, button models (kind:"button") on
+shop-button.html. Every card has one button, a WhatsApp enquiry with the model
+and price filled in. `lead` is weeks to the customer: supplier estimate plus one
+week of shipping (1 = ready to ship, 0 = ask us). Change a price in CATALOGUE and
+the card updates; change it in the page's Product JSON-LD and llms.txt too.
 
 Analytics
 ---------

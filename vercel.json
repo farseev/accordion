@@ -13,6 +13,11 @@
       "permanent": true
     },
     {
+      "source": "/shop-button",
+      "destination": "/shop-button.html",
+      "permanent": true
+    },
+    {
       "source": "/exploring-accordion-lessons-and-buying-options-in-singapore",
       "destination": "/exploring-accordion-lessons-and-buying-options-in-singapore.html",
       "permanent": true

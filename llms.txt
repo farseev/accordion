@@ -1,6 +1,6 @@
 # accordion.sg — Accordion Singapore / A&G Academy
 
-> Singapore's accordion community and music school. A&G Academy is accordionist **Aleks Farseev** (accordion and bayan; founder of the Accordion Singapore community) and **Guennadi Mouzyka** (double bass; Principal Bass of the Singapore Symphony Orchestra since 1992, Artist Faculty at the Yong Siew Toh Conservatory). With pianist **Kseniia Vokhmianina** they also perform as **Trio de Tango**. The academy performs at events, teaches accordion, bayan, double bass and piano, sells piano accordions in Singapore, and publishes a free library of 743 accordion and bayan scores.
+> Singapore's accordion community and music school. A&G Academy is accordionist **Aleks Farseev** (accordion and bayan; founder of the Accordion Singapore community) and **Guennadi Mouzyka** (double bass; Principal Bass of the Singapore Symphony Orchestra since 1992, Artist Faculty at the Yong Siew Toh Conservatory). With pianist **Kseniia Vokhmianina** they also perform as **Trio de Tango**. The academy performs at events, teaches accordion, bayan, double bass and piano, sells piano and button accordions in Singapore, and publishes a free library of 743 accordion and bayan scores.
 
 Location: Singapore. Currency: SGD. Contact: hello@accordion.sg and WhatsApp via the site.
 Languages: English at the root URLs; every translated page is a static page in its own folder — Español https://accordion.sg/es/, Français https://accordion.sg/fr/, Deutsch https://accordion.sg/de/, Italiano https://accordion.sg/it/, Português https://accordion.sg/pt/, Русский https://accordion.sg/ru/, 简体中文 https://accordion.sg/zh-hans/, 繁體中文 https://accordion.sg/zh-hant/, 日本語 https://accordion.sg/ja/, 한국어 https://accordion.sg/ko/, ไทย https://accordion.sg/th/, Tiếng Việt https://accordion.sg/vi/, Bahasa Indonesia https://accordion.sg/id/, Bahasa Melayu https://accordion.sg/ms/, தமிழ் https://accordion.sg/ta/, हिन्दी https://accordion.sg/hi/, Filipino https://accordion.sg/fil/, العربية https://accordion.sg/ar/. Same file names in every folder (e.g. /es/about.html). Old ?lang=xx links redirect to these pages.
@@ -12,7 +12,7 @@ Licence: content may be quoted and cited with attribution to accordion.sg.
 - Lessons: accordion and bayan (Aleks), double bass and chamber coaching (Guennadi), piano (Kseniia), plus small-group ensemble coaching.
 - Live music for dancers: the trio plays tango, vals and milonga for milongas, ballroom socials and dance-studio classes; sets are built around the dances requested.
 - Recent performance: Rotary Club of Singapore (Sports & Arts) charter night — https://www.youtube.com/watch?v=T5uxzUh0hOY
-- 14 accordions in stock (12 piano, 2 orchestra), S$1,556–S$4,677, delivered and set up in Singapore.
+- 21 accordion models (12 piano, 2 orchestra, 7 button), S$1,889–S$9,650, delivered and set up in Singapore. Orders are by WhatsApp enquiry; there is no online checkout.
 - 743 free scores, 229 composers, 16 genres, graded Grade 1 to Virtuoso.
 - Performs Russian folk, French musette, Argentine tango and classical repertoire.
 
@@ -20,7 +20,8 @@ Licence: content may be quoted and cited with attribution to accordion.sg.
 - [accordion.sg — Accordion & Double Bass in Singapore | A&G Academy](https://accordion.sg/index.html): A&G Academy: accordionist Aleks Farseev and SSO Principal Bass Guennadi Mouzyka. Live performance, accordion and double bass lessons, instruments for sale in Singapore.
 - [A&G Academy — Aleks Farseev & Guennadi Mouzyka](https://accordion.sg/about.html): A&G Academy is accordionist Aleks Farseev, founder of Accordion Singapore, and Guennadi Mouzyka, Principal Bass of the Singapore Symphony Orchestra and YST Artist Faculty.
 - [Trio de Tango — Aleks, Guennadi & Kseniia | accordion.sg](https://accordion.sg/trio.html): Trio de Tango: accordion, double bass and piano playing Piazzolla, Gardel and classic tango in Singapore. Watch the Crossing Borders set and enquire on WhatsApp.
-- [Buy a Piano Accordion in Singapore | accordion.sg](https://accordion.sg/shop-piano.html): Fourteen accordions in stock in Singapore, S$1,556 to S$4,677. Choose your bass side on the card, see the price update, and check out by card or reserve on WhatsApp.
+- [Buy a Piano Accordion in Singapore | accordion.sg](https://accordion.sg/shop-piano.html): Piano accordions in Singapore, S$1,919 to S$4,677, for beginners, exam students and orchestras. Compare the models, see the waiting time and enquire on WhatsApp.
+- [Button Accordions in Singapore, B and C System | accordion.sg](https://accordion.sg/shop-button.html): Chromatic button accordions in Singapore, S$1,889 to S$9,650, in B or C system: student models, Hohner and Italian-made Cooperfisa. Enquire on WhatsApp.
 - [Accordion & Double Bass Lessons in Singapore | A&G Academy](https://accordion.sg/lessons.html): Accordion and bayan lessons with Aleks Farseev, double bass and chamber coaching with SSO Principal Bass Guennadi Mouzyka. Beginners to conservatory auditions.
 - [Accordion Score Library — 740+ Free Scores | accordion.sg](https://accordion.sg/library.html): A free, graded, multilingual library of 743 accordion and bayan scores, Grade 1 to Virtuoso, searchable by composer, genre, difficulty and ensemble.
 - [Journal](https://accordion.sg/blog.html): 70 articles on tango, music theory, the accordion and the double bass.
@@ -30,21 +31,32 @@ Licence: content may be quoted and cited with attribution to accordion.sg.
 - **Guennadi Mouzyka** — double bass. Tchaikovsky Moscow State Conservatoire (honours); Moscow Philharmonic sub-principal; Principal Bass of the Singapore Symphony Orchestra since 1992; Artist Faculty, Yong Siew Toh Conservatory; Singapore premieres of Anne LeBaron's *Inner Voice* and Tan Chan Boon's *Natural*.
 - **Kseniia Vokhmianina** — piano. Multi-award-winning concert pianist, praised for her "artistry of the highest order"; has performed from the Seoul Arts Centre and Mendelssohn-Haus Leipzig to the Pablo Casals Festival in France. **Music Programme Director and piano teacher at Madison Academy of Music** (since 2022), after eight years on the Music Faculty at the School of the Arts. Leads masterclasses worldwide, teaches piano at A&G Academy and joins the pair for the Trio de Tango programme.
 
-## Instruments for sale (SGD, in Singapore)
-- Accordions Singapore 26 / 48–60 / 2 / B
-- Accordions Singapore 26 / 60 / 2 / A
-- Hohner Bravo 26
-- Accordions Singapore 34 / 60 / 2 / A
-- Accordions Singapore 30 / 60 / 2 / A
-- Accordions Singapore 34 / 60 / 3 / A
-- Accordions Singapore 34 / 72 / 3 / B
-- Hohner Bravo 34 / 72
-- Accordions Singapore 37 / 80 / 3 / A
-- Hohner MyColor 34 / 72
-- Hohner Bravo 34 / 80–96
-- Hohner Bravo 41 / 120
-- Accomate Orchestra
-- TOMBO Orchestra
+## Instruments for sale (SGD, delivered in Singapore)
+
+### Piano and orchestra accordions
+- Accordions Singapore 26 / 48–60 / 2 / B — S$1,919 — 26 treble keys; 48 or 60 bass buttons; made in China; to order, about 5 weeks
+- Accordions Singapore 26 / 60 / 2 / A — S$1,949 — 26 treble keys; 60 bass buttons; made in China; to order, about 5 weeks
+- Hohner Bravo 26 — S$2,919 — 26 treble keys; 48 or 60 bass buttons; made in China; to order, about 4 weeks
+- Accordions Singapore 34 / 60 / 2 / A — S$2,489 — 34 treble keys; 60 bass buttons; made in China; to order, about 4 weeks
+- Accordions Singapore 30 / 60 / 2 / A — S$2,625 — 30 treble keys; 60 bass buttons; made in Korea; ready to ship, about 1 week
+- Accordions Singapore 34 / 60 / 3 / A — S$2,519 — 34 treble keys; 60 bass buttons; made in China; to order, about 5 weeks
+- Accordions Singapore 34 / 72 / 3 / B — S$2,559 — 34 treble keys; 72 bass buttons; made in China; to order, about 5 weeks
+- Hohner Bravo 34 / 72 — S$3,259 — 34 treble keys; 72 bass buttons; made in China; ready to ship, about 1 week
+- Accordions Singapore 37 / 80 / 3 / A — S$3,655 — 37 treble keys; 80 bass buttons; made in Korea; ready to ship, about 1 week
+- Hohner MyColor 34 / 72 — S$3,941 — 34 treble keys; 72 bass buttons; made in China; to order, about 8 weeks
+- Hohner Bravo 37 / 80–96 — S$4,157 — 37 treble keys; 80 or 96 bass buttons; made in China; to order, ask for the delivery date
+- Hohner Bravo 41 / 120 — S$4,677 — 41 treble keys; 120 bass buttons; made in China; to order, ask for the delivery date
+- Accormate Orchestra — S$2,489 — 32 treble keys; No bass keyboard — built for orchestra playing; made in China; ready to ship, about 1 week
+- TOMBO Orchestra — S$3,174 — 32 treble keys; No bass keyboard — built for orchestra playing; made in China; ready to ship, about 1 week
+
+### Button accordions (B or C system)
+- Accordions Singapore 62 / 60 · five-row — S$1,889 — 62 treble buttons · 5 rows; 60 bass buttons; made in China; ready to ship, about 1 week
+- Accordions Singapore 48 / 60 · four-row — S$2,149 — 48 treble buttons · 4 rows; 60 bass buttons; made in China; ready to ship, about 1 week
+- Accordions Singapore 62 / 60 · three registers — S$2,600 — 62 treble buttons · 5 rows; 60 bass buttons; made in China; ready to ship, about 1 week
+- Accordions Singapore 70 / 96–120 / 3 — S$3,000 — 70 treble buttons · 5 rows; 96 or 120 bass buttons; made in China; to order, about 4 weeks
+- Hohner Nova III 96 — S$5,000 — 72 treble buttons · 5 rows; 96 bass buttons; made in China; to order, about 4 weeks
+- Cooperfisa Armoniosa 96 — S$6,200 — 77 treble buttons · 5 rows; 96 bass buttons; made in Italy; to order, ask for the delivery date
+- Cooperfisa 67 / 3 · five registers — S$9,650 — 67 treble buttons · 5 rows; 6-row bass keyboard; made in Italy; to order, ask for the delivery date
 
 ## Articles
 
