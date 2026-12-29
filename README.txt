@@ -91,7 +91,7 @@ The one file to edit
 script.js, top of file:
   SITE.whatsapp   the number every enquiry button uses (+65 9122 7009)
   SITE.email      the contact address
-  CATALOGUE       the 21 instruments: photo, name, tier, specs, prices, lead time
+  CATALOGUE       the 25 instruments: photo, name, tier, specs, prices, lead time
 Piano models show on shop-piano.html, button models (kind:"button") on
 shop-button.html. Every card has one button, a WhatsApp enquiry with the model
 and price filled in. `lead` is weeks to the customer: supplier estimate plus one
