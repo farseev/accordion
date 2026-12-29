@@ -51,9 +51,19 @@ accordion_pdfs/ next to index.html, using the filenames in scores-data.js.
 Links between articles, shop, scores and videos
 ------------------------------------------------
 tools/crosslinks.py holds the whole map: for every article, what to read next, which
-accordions and scores to show, and which video. After adding an article or changing the
-map run:  python3 tools/crosslinks.py && python3 tools/i18n.py build
-An article that is not in the map gets the default links of its category. Shop cards take
+accordions and scores to show, and which video.
+
+For every new article (its page and its card in blog.html must exist first):
+  1. In tools/crosslinks.py give it a short key in TITLE and an entry in ART: three articles
+     to read next, accordions (or ""), scores from SCORE (or []), a MORE key, a WATCH key.
+     Only link what really fits; an empty value is better than a forced one.
+  2. Add its key to at least one related older article in ART (swap out the weakest of the
+     three), and to a list on the shop, library or home page if it belongs there.
+  3. Run:  python3 tools/crosslinks.py --check
+     It rewrites the links and fails until steps 1 and 2 are done for every article.
+  4. Then translate and build as described under Languages.
+Older articles, the shop, library and home pages change too when this runs. That is expected.
+Without an entry an article gets only the default links of its category. Shop cards take
 their articles from `read` and their score filter from `play` in script.js; score cards
 choose theirs in storiesOf() in scores.js.
 

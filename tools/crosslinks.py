@@ -2,6 +2,7 @@
 """Cross-links between the Journal, the shop, the Score Library and the videos (standard library only).
 
   python3 tools/crosslinks.py        rewrite the <!--xl:NAME--> ... <!--/xl--> blocks in the English pages
+  python3 tools/crosslinks.py --check   rewrite, then fail if an article has no entry of its own or nothing links to it
   python3 tools/i18n.py build        then carry them into every language
 
 One place decides what links to what:
@@ -133,7 +134,7 @@ ART = {
  "kids": ("size first easy", "as-26-48-60-2b hohner-bravo-26", [27, 664, 729], "easy", ""),
  "size": ("choose kids bass", "as-26-48-60-2b as-37-80-3a", [], "", ""),
  "exploring": ("choose cost adult", "as-30-60-2a btn-62-60-blue", [96, 102, 122], "easy", ""),
- "hohner": ("cost size choose", "hohner-bravo-34-72 hohner-nova-iii-96", [], "", ""),
+ "hohner": ("cost choose roland", "hohner-bravo-34-72 hohner-nova-iii-96", [], "", ""),
  "cost": ("mistakes choose hohner", "as-26-60-2a as-37-80-3a", [], "", ""),
  "choose": ("size mistakes pianobutton", "as-30-60-2a as-34-72-3b", [96, 102, 383], "all", ""),
  "roland": ("choose cost registers", "as-30-60-2a as-37-80-3a", [], "", ""),
@@ -330,6 +331,8 @@ def main():
     for f in sorted(glob.glob(os.path.join(ROOT, "*.html"))):
         page = os.path.basename(f); slug = page[:-5]; s = o = rd(page)
         if 'http-equiv="refresh"' in s: continue
+        if page == "blog.html":
+            s = re.sub(r'(data-t="blog\.all">All</span> )\d+', lambda m: m.group(1) + str(len(CAT)), s, count=1)
         if page in BLOCKS:
             for name, fn in BLOCKS[page].items():
                 pat = re.compile(r"<!--xl:%s-->.*?<!--/xl-->" % re.escape(name), re.S)
@@ -340,6 +343,21 @@ def main():
             if c != 1: sys.exit("%s: no related-articles block" % page)
         if s != o: wr(page, s); n += 1
     print("crosslinks: %d pages updated, %d articles" % (n, len(CAT)))
+    if "--check" in sys.argv: check()
+
+def check():
+    """Every article needs its own TITLE + ART entry, and a link from at least one page other than the journal index."""
+    mapped = {v for k, v in TITLE.items() if k in ART}
+    linked = {}
+    for f in glob.glob(os.path.join(ROOT, "*.html")):
+        page = os.path.basename(f)
+        if page == "blog.html": continue
+        for s in set(re.findall(r'data-a="([^"]+)"|class="relcard" href="([^"]+)\.html"', rd(page))):
+            linked.setdefault(s[0] or s[1], set()).add(page)
+    bad = ["%s: no entry in TITLE and ART, so it has only the default links" % s for s in sorted(CAT) if s not in mapped]
+    bad += ["%s: no other page links to it" % s for s in sorted(CAT) if not linked.get(s, set()) - {s + ".html"}]
+    print("\n".join(bad) if bad else "crosslinks check: every article has its own links, and is linked to")
+    if bad: sys.exit(1)
 
 if __name__ == "__main__":
     main()
