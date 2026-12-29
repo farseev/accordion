@@ -70,6 +70,9 @@ body.stage .btn.prim:hover{background:var(--peri);color:var(--plum)}
 .hero.dark h1,.hero.dark .lead{color:#fff}
 .hero.dark .lead{color:var(--mist)}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+@media(min-width:641px){.hero-cta:has(.shopcta){display:grid;grid-template-columns:auto auto;width:max-content;max-width:100%}.btn.shopcta{grid-column:1/-1}}
+.heroimg.dark .btn.shopcta{background:#fff;border-color:#fff;color:var(--plum)}
+.heroimg.dark .btn.shopcta:hover{background:var(--mist);border-color:var(--mist);color:var(--plum)}
 .frame{position:relative;border:1px solid var(--hair-l);background:#fff}
 .stage .frame,body.stage .frame{border-color:var(--hair-d);background:var(--card-dark)}
 
