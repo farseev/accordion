@@ -16,6 +16,7 @@ const SITE = {
      tier      filter group(s), space separated; the first one is the badge unless `badge` is set
      lead      weeks until it is with the customer = supplier estimate + 1 week shipping
                1 = ready to ship, 0 = ask us for the date
+     variants  label + price; `img` swaps the photo when that option is chosen (B / C button layout)
      options   what the toggles choose: "bass" (default), "voice" or "system"            */
 const CATALOGUE = [
   { id:"as-26-48-60-2b", lead:5, img:"as-26-48-60-2b.jpg", brand:"Accordions Singapore", name:"26 / 48–60 / 2 / B", tier:"student",
@@ -101,22 +102,22 @@ const CATALOGUE = [
   { id:"btn-62-60-blue", kind:"button", options:"system", lead:1, img:"btn-62-60-blue.jpg", brand:"Accordions Singapore", name:"62 / 60 · five-row", tier:"student",
     origin:"China", keys:"62 treble buttons · 5 rows", bass:"60 bass buttons", reeds:"Ask us for the reed set",
     blurb:"The way in. Five rows under the right hand and a light 60-bass body, so the fingering you learn here carries straight up to a full-size instrument.",
-    variants:[{label:"B griff", price:1889},{label:"C griff", price:1889}] },
+    variants:[{label:"B griff", price:1889},{label:"C griff", price:1889, img:"btn-62-60-blue-c.jpg"}] },
 
   { id:"btn-48-60-blue", kind:"button", options:"system", lead:1, img:"btn-48-60-blue.jpg", brand:"Accordions Singapore", name:"48 / 60 · four-row", tier:"student",
     origin:"China", keys:"48 treble buttons · 4 rows", bass:"60 bass buttons", reeds:"Ask us for the reed set",
     blurb:"Four rows, a metal grille and a compact 60-bass body. Easy to carry to class and quick to get your hand around.",
-    variants:[{label:"B griff", price:2149},{label:"C griff", price:2149}] },
+    variants:[{label:"B griff", price:2149},{label:"C griff", price:2149, img:"btn-48-60-blue-c.jpg"}] },
 
   { id:"btn-62-60-red", kind:"button", options:"system", lead:1, img:"btn-62-60-red.jpg", brand:"Accordions Singapore", name:"62 / 60 · three registers", tier:"intermediate",
     origin:"China", keys:"62 treble buttons · 5 rows", bass:"60 bass buttons", reeds:"3 treble registers",
     blurb:"Three register switches and five rows: enough colour for exam pieces in a body that is still easy to hold. Also comes with a metal grille, in black or red, at the same price. Ask us for photos.",
-    variants:[{label:"B griff", price:2600},{label:"C griff", price:2600}] },
+    variants:[{label:"B griff", price:2600},{label:"C griff", price:2600, img:"btn-62-60-red-c.jpg"}] },
 
   { id:"btn-70-96-120-3", kind:"button", options:"system", lead:4, img:"btn-70-96-120-3.jpg", brand:"Accordions Singapore", name:"70 / 96–120 / 3", tier:"intermediate",
     origin:"China", keys:"70 treble buttons · 5 rows", bass:"96 or 120 bass buttons", reeds:"3 treble reeds",
     blurb:"The full-size step up: three treble reeds and 70 buttons, with 96 or 120 basses at the same price.",
-    variants:[{label:"B griff", price:3000},{label:"C griff", price:3000}] },
+    variants:[{label:"B griff", price:3000},{label:"C griff", price:3000, img:"btn-70-96-120-3-c.jpg"}] },
 
   { id:"hohner-nova-iii-96", kind:"button", options:"system", lead:4, img:"hohner-nova-iii-96.jpg", brand:"Hohner", name:"Nova III 96", tier:"advanced",
     origin:"China", keys:"72 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"3 treble reeds · 5 registers · 3 bass registers",
@@ -126,27 +127,27 @@ const CATALOGUE = [
   { id:"btn-kr-52-60-white", kind:"button", options:"system", lead:1, img:"btn-kr-52-60-white.jpg", brand:"Accomate", name:"52 / 60 / 2 · white", tier:"intermediate",
     origin:"Korea", keys:"52 treble buttons · 4 rows", bass:"60 bass buttons", reeds:"2 treble reeds · 3 registers",
     blurb:"Korean-built, in white pearl with a cut-out fan grille and matching bellows. Two treble reeds, four rows and 60 basses keep the body compact.",
-    variants:[{label:"B griff", price:5000},{label:"C griff", price:5000}] },
+    variants:[{label:"B griff", price:5000, img:"btn-kr-52-60-white-b.jpg"},{label:"C griff", price:5000}] },
 
   { id:"btn-kr-52-60-red", kind:"button", options:"system", lead:1, img:"btn-kr-52-60-red.jpg", brand:"Accomate", name:"52 / 60 / 2 · red", tier:"intermediate",
     origin:"Korea", keys:"52 treble buttons · 4 rows", bass:"60 bass buttons", reeds:"2 treble reeds · 3 registers",
     blurb:"The same Korean-built, two-reed four-row in red pearl, with red bellows.",
-    variants:[{label:"B griff", price:5000},{label:"C griff", price:5000}] },
+    variants:[{label:"B griff", price:5000, img:"btn-kr-52-60-red-b.jpg"},{label:"C griff", price:5000}] },
 
   { id:"btn-kr-75-96-white", kind:"button", options:"system", lead:1, img:"btn-kr-75-96-white.jpg", brand:"Accomate", name:"75 / 96 / 2 · white", tier:"advanced",
     origin:"Korea", keys:"75 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"2 treble reeds · 3 registers · 2 bass registers",
     blurb:"Korean-built, with two treble reeds, five rows, 96 basses and two bass registers. White pearl with chrome bars across the grille.",
-    variants:[{label:"B griff", price:5500},{label:"C griff", price:5500}] },
+    variants:[{label:"B griff", price:5500},{label:"C griff", price:5500, img:"btn-kr-75-96-white-c.jpg"}] },
 
   { id:"btn-kr-76-96-red", kind:"button", options:"system", lead:1, img:"btn-kr-76-96-red.jpg", brand:"Accomate", name:"76 / 96 / 2 · red", tier:"advanced",
     origin:"Korea", keys:"76 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"2 treble reeds · 3 registers · 2 bass registers",
     blurb:"Korean-built, with two treble reeds, five rows, 96 basses and two bass registers. Red pearl with a sunburst grille.",
-    variants:[{label:"B griff", price:5500},{label:"C griff", price:5500}] },
+    variants:[{label:"B griff", price:5500},{label:"C griff", price:5500, img:"btn-kr-76-96-red-c.jpg"}] },
 
   { id:"cooperfisa-armoniosa-96", kind:"button", options:"system", lead:0, img:"cooperfisa-armoniosa-96.jpg", brand:"Cooperfisa", name:"Armoniosa 96", tier:"italian advanced",
     origin:"Italy", keys:"77 treble buttons · 5 rows", bass:"96 bass buttons", reeds:"2 treble reeds · light tremolo",
     blurb:"Italian-built: our top class for build quality. Two treble reeds with a light tremolo, registers at the back, and a blue pearl finish.",
-    variants:[{label:"B griff", price:6200},{label:"C griff", price:6200}] },
+    variants:[{label:"B griff", price:6200},{label:"C griff", price:6200, img:"cooperfisa-armoniosa-96-c.jpg"}] },
 
   { id:"cooperfisa-italia-3", kind:"button", options:"system", lead:0, img:"cooperfisa-italia-3.jpg", brand:"Cooperfisa", name:"67 / 3 · five registers", tier:"italian advanced",
     origin:"Italy", keys:"67 treble buttons · 5 rows", bass:"6-row bass keyboard", reeds:"3 treble reeds · 5 registers",
@@ -191,7 +192,7 @@ function cardHTML(p){
   const spec = (k,fb,v) => `<li><span data-k="${k}" data-fb="${fb}">${T(k,fb)}</span><span dir="ltr" lang="en">${v}</span></li>`;
   return `<article class="prod${badge==="italian"?" top-class":""}" data-id="${p.id}" data-tier="${p.tier}">
     <div class="top">
-      <img class="shot" src="${IMG_BASE}${p.img}" alt="${p.brand} ${p.name} ${button?"button":"piano"} accordion" width="1200" height="840"
+      <img class="shot" src="${IMG_BASE}${p.variants[0].img||p.img}" alt="${p.brand} ${p.name} ${button?"button":"piano"} accordion" width="1200" height="840"
           loading="lazy" onerror="this.parentNode.classList.add('noshot');this.remove()">
       <div class="glyph">&#127900;</div>
       <span class="tier">${T(...TIER[badge])}</span>
@@ -219,6 +220,8 @@ function syncCard(card, p){
   const i = +(card.querySelector(".opt.on")?.dataset.i ?? 0);
   const v = p.variants[i];
   card.querySelector(".pval").textContent = sgd(v.price);
+  const shot = card.querySelector(".shot"), src = IMG_BASE + (v.img || p.img);
+  if(shot && shot.getAttribute("src") !== src) shot.src = src;
   const label = `${p.brand} ${p.name}${p.variants.length > 1 ? ` (${v.label})` : ""}`;
 
   /* the only action: a WhatsApp enquiry, pre-filled with the exact model and price */

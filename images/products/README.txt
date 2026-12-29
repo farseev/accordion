@@ -31,4 +31,15 @@ background; everything else uses the light lavender one.
   cooperfisa-armoniosa-96.jpg  Cooperfisa Armoniosa 96
   cooperfisa-italia-3.jpg      Cooperfisa 67 / 3 · five registers
 
+B and C griff: button accordions with two button colours have a second photo,
+shown when the customer picks the other system (`img` on the variant). Same
+photo, only the treble button colours changed to that layout (ElevenLabs).
+  <name>-c.jpg   C griff: btn-62-60-blue, btn-48-60-blue, btn-62-60-red,
+                 btn-70-96-120-3, cooperfisa-armoniosa-96,
+                 btn-kr-75-96-white, btn-kr-76-96-red
+  <name>-b.jpg   B griff: btn-kr-52-60-white, btn-kr-52-60-red
+                 (the original photos of these two show C griff)
+Hohner Nova III 96 and Cooperfisa 67 / 3 have all-white buttons, so B and C
+look the same and share one photo.
+
 To replace one, drop in a file of the same name and size.
