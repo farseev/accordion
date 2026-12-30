@@ -36,7 +36,7 @@ from html.parser import HTMLParser
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://accordion.sg"
 I18N = os.path.join(ROOT, "i18n")
-TODAY = "2026-12-29"
+TODAY = "2026-12-30"
 
 # code, folder, hreflang + <html lang>, og:locale, native name, runtime key (legacy ?lang= value), extra font
 LANGS = [
